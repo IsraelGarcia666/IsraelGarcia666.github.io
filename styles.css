@@ -15,7 +15,7 @@
 body {
   background-color: var(--bg-color);
   color: var(--text-color);
-  background-image: url("portfolio-wallpaper2.png");
+  background-image: url("Cyber-Metal Code Sanctuary.png");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -298,7 +298,7 @@ body {
 
 /* Darken form controls in Contact section */
 #contact .form-control {
-  background-color: rgba(40, 44, 52, 0.85);
+  background-color: rgba(15, 15, 15, 0.85);
   color: #e8ecf1;
   border: 1px solid rgba(255, 255, 255, 0.15);
 }
@@ -309,7 +309,7 @@ body {
 
 /* Focus state (important for UX) */
 #contact .form-control:focus {
-  background-color: rgba(40, 44, 52, 0.95);
+  background-color: rgba(16, 16, 16, 0.95);
   color: #ffffff;
   border-color: #0d6efd; /* Bootstrap primary */
   box-shadow: none;
@@ -444,7 +444,7 @@ body {
 
 .contact-icon:hover {
   transform: translateY(-2px);
-  background: rgba(13, 110, 253, 0.18); /* no white */
+  background: rgba(0, 0, 0, 0.531); /* no white */
   border-color: rgba(13, 110, 253, 0.55);
   color: #0d6efd;
 }
@@ -460,6 +460,12 @@ body {
 
 .email-icon {
   font-size: 2.1rem; /* bigger without affecting the social buttons */
+}
+/* Contact note */
+#contact .alert-secondary {
+  background-color: rgba(14, 14, 14, 0.85);
+  color: var(--text-color);
+  border: 1px solid rgba(0, 255, 100, 0.25);
 }
 
 /* Slightly smaller on very small screens */
@@ -512,8 +518,8 @@ img {
 }
 
 .profile-img {
-  max-width: 180px;
-  border-radius: 12px;
+  max-width: 240px;
+  border-radius: 12px; /* slightly bigger */
 }
 
 /* =========================
@@ -522,15 +528,6 @@ img {
 
 .text-muted {
   color: var(--muted-text) !important;
-}
-.profile-img {
-  max-width: 240px; /* slightly bigger */
-  opacity: 0.65; /* subtle transparency */
-  transition: opacity 0.3s ease;
-}
-
-.profile-img:hover {
-  opacity: 1;
 }
 
 /* Improve About text readability on small screens */
