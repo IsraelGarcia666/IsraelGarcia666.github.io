@@ -65,32 +65,49 @@ const translations = {
     hobbySportsItem1: "Football",
     hobbySportsItem2: "Cycling",
 
-    skillsTitle: "Skills",
-    skillsBadge: "Technical & Practical Skills",
+    skillsTitle: "Technical Skills & Tools",
+    skillsHint: "Tap a category to explore skills and technologies.",
+    skillsClose: "Close",
 
-    skillsProgrammingTitle: "Programming",
+    skillsProgrammingTitle: "Programming & Web Development",
     skillsProgrammingText:
-      "Developing Python programming skills through coursework, problem-solving exercises, and practical projects such as the EV Charging Optimizer.",
+      "Practical experience developing responsive web applications using HTML, CSS, JavaScript, Bootstrap and Tailwind CSS, complemented by Python fundamentals, REST APIs and external JavaScript libraries.",
 
-    skillsDatabaseTitle: "Databases",
+    skillsDatabaseTitle: "Databases & Information Systems",
     skillsDatabaseText:
-      "Practical experience with relational database design and SQL using MySQL and HeidiSQL, including JOIN, GROUP BY, constraints, and database relationships.",
+      "Foundational knowledge of SQL and relational database design, with practical experience using MySQL, HeidiSQL and MySQL Workbench.",
 
-    skillsWebTitle: "Web Development",
-    skillsWebText:
-      "Building responsive and multilingual websites using HTML, CSS, Bootstrap, and basic JavaScript, with projects published through GitHub Pages.",
-
-    skillsNetworkTitle: "Networks & Systems",
+    skillsNetworkTitle: "Networking & IT Infrastructure",
     skillsNetworkText:
-      "Hands-on coursework with Linux, Cisco Packet Tracer, Wireshark, IP addressing, DHCP, connectivity testing, command-line tools, and basic firewall configuration with UFW.",
+      "Practical coursework in network configuration, connectivity troubleshooting and traffic analysis using Cisco Packet Tracer and Wireshark.",
+
+    skillsLinuxTitle: "Linux & Cloud Computing",
+    skillsLinuxText:
+      "Hands-on experience with Fedora Linux, Bash and basic system administration, AWS cloud fundamentals and web application deployment using Cloudflare.",
+
+    skillsSecurityTitle: "Cybersecurity",
+    skillsSecurityText:
+      "Foundational information security knowledge, with practical experience in CTF challenges, CyberChef, vulnerability assessment and introductory digital forensics.",
+
+    skillsDesignTitle: "Software & Service Design",
+    skillsDesignText:
+      "Practical academic experience with Agile methodologies, requirements engineering, user stories, API design, prototyping and visual modeling using Lucidchart.",
+
+    skillsMarketingTitle: "Digital Marketing",
+    skillsMarketingText:
+      "Foundational knowledge of SEO, digital advertising, inbound marketing and competitor analysis, supported by Google and HubSpot training and certifications.",
 
     skillsToolsTitle: "Development Tools & Platforms",
     skillsToolsText:
-      "Using Git, GitHub, Visual Studio Code, and Markdown for development, version control, and documentation, with basic experience in Microsoft Azure.",
+      "Practical experience using Visual Studio Code, Git, GitHub, Node.js, npm, Vite and Markdown for development, dependency management, version control and documentation.",
+
+    skillsBusinessTitle: "Business & Productivity Systems",
+    skillsBusinessText:
+      "Extensive professional experience with Oracle JD Edwards EnterpriseOne in pharmaceutical logistics, complemented by practical experience with Microsoft 365 and Windows.",
 
     skillsCreativeTitle: "Creative & Media Tools",
     skillsCreativeText:
-      "Experience with Cubase and Guitar Pro for music production, MIDI, notation, and arrangement, as well as NCH and VideoPad for basic video and media editing.",
+      "Experience with Cubase and Guitar Pro for music production, MIDI, notation and arrangement, alongside VideoPad and Clipchamp for basic video editing.",
 
     projectsTitle: "Projects",
 
@@ -243,32 +260,49 @@ const translations = {
     hobbySportsItem1: "Jalkapallo",
     hobbySportsItem2: "Pyöräily",
 
-    skillsTitle: "Osaaminen",
-    skillsBadge: "Tekniset ja käytännön taidot",
+    skillsTitle: "Tekniset taidot ja työkalut",
+    skillsHint: "Tutustu taitoihin ja teknologioihin valitsemalla kategoria.",
+    skillsClose: "Sulje",
 
-    skillsProgrammingTitle: "Ohjelmointi",
+    skillsProgrammingTitle: "Ohjelmointi ja web-kehitys",
     skillsProgrammingText:
-      "Kehitän Python-ohjelmointitaitojani opintojen, ongelmanratkaisuharjoitusten ja käytännön projektien, kuten EV Charging Optimizer -sovelluksen, avulla.",
+      "Käytännön kokemusta responsiivisten verkkosovellusten kehittämisestä HTML:n, CSS:n, JavaScriptin, Bootstrapin ja Tailwind CSS:n avulla sekä Pythonin perusteista, REST-rajapinnoista ja ulkoisista JavaScript-kirjastoista.",
 
-    skillsDatabaseTitle: "Tietokannat",
+    skillsDatabaseTitle: "Tietokannat ja tietojärjestelmät",
     skillsDatabaseText:
-      "Käytännön kokemusta relaatiotietokantojen suunnittelusta ja SQL:n käytöstä MySQL:n ja HeidiSQL:n avulla, mukaan lukien JOIN, GROUP BY, rajoitteet ja tietokantojen väliset suhteet.",
+      "SQL:n ja relaatiotietokantojen suunnittelun perusteet sekä käytännön kokemusta MySQL:n, HeidiSQL:n ja MySQL Workbenchin käytöstä.",
 
-    skillsWebTitle: "Web-kehitys",
-    skillsWebText:
-      "Responsiivisten ja monikielisten verkkosivustojen rakentaminen HTML:n, CSS:n, Bootstrapin ja JavaScriptin perusteiden avulla sekä projektien julkaiseminen GitHub Pagesissa.",
-
-    skillsNetworkTitle: "Tietoverkot ja järjestelmät",
+    skillsNetworkTitle: "Tietoverkot ja IT-infrastruktuuri",
     skillsNetworkText:
-      "Käytännön harjoituksia Linuxilla, Cisco Packet Tracerilla ja Wiresharkilla sekä IP-osoitteiden, DHCP:n, verkkoyhteyksien testauksen, komentorivityökalujen ja UFW-palomuurin perusteiden parissa.",
+      "Käytännön harjoituksia tietoverkkojen konfiguroinnissa, yhteysongelmien selvittämisessä ja verkkoliikenteen analysoinnissa Cisco Packet Tracerin ja Wiresharkin avulla.",
+
+    skillsLinuxTitle: "Linux ja pilvipalvelut",
+    skillsLinuxText:
+      "Käytännön kokemusta Fedora Linuxista, Bashista ja järjestelmänhallinnan perusteista sekä AWS-pilvipalvelujen perusteista ja verkkosovellusten julkaisemisesta Cloudflaren avulla.",
+
+    skillsSecurityTitle: "Kyberturvallisuus",
+    skillsSecurityText:
+      "Tietoturvan perusteet sekä käytännön kokemusta CTF-haasteista, CyberChefistä, haavoittuvuuksien arvioinnista ja digitaalisen tutkinnan perusteista.",
+
+    skillsDesignTitle: "Ohjelmisto- ja palvelusuunnittelu",
+    skillsDesignText:
+      "Opinnoissa hankittua käytännön kokemusta ketteristä menetelmistä, vaatimusten määrittelystä, käyttäjätarinoista, rajapintojen suunnittelusta, prototyyppien kehittämisestä ja visuaalisesta mallintamisesta Lucidchartilla.",
+
+    skillsMarketingTitle: "Digitaalinen markkinointi",
+    skillsMarketingText:
+      "Hakukoneoptimoinnin, digitaalisen mainonnan, inbound-markkinoinnin ja kilpailija-analyysin perusteet sekä Googlen ja HubSpotin koulutuksia ja sertifikaatteja.",
 
     skillsToolsTitle: "Kehitystyökalut ja alustat",
     skillsToolsText:
-      "Git-, GitHub-, Visual Studio Code- ja Markdown-työkalujen käyttö kehityksessä, versionhallinnassa ja dokumentoinnissa sekä perustason kokemus Microsoft Azuresta.",
+      "Käytännön kokemusta Visual Studio Coden, Gitin, GitHubin, Node.js:n, npm:n, Viten ja Markdownin käytöstä ohjelmistokehityksessä, riippuvuuksien hallinnassa, versionhallinnassa ja dokumentoinnissa.",
+
+    skillsBusinessTitle: "Liiketoiminta- ja tuottavuusjärjestelmät",
+    skillsBusinessText:
+      "Laaja ammatillinen kokemus Oracle JD Edwards EnterpriseOne -järjestelmän käytöstä lääkelogistiikassa sekä käytännön kokemusta Microsoft 365:n ja Windowsin käytöstä.",
 
     skillsCreativeTitle: "Luovat ja mediatyökalut",
     skillsCreativeText:
-      "Kokemusta Cubasen ja Guitar Pron käytöstä musiikkituotannossa, MIDI-työskentelyssä, nuotinnuksessa ja sovittamisessa sekä NCH:n ja VideoPadin käytöstä videoiden ja median perusmuokkauksessa.",
+      "Kokemusta Cubasen ja Guitar Pron käytöstä musiikkituotannossa, MIDI-työskentelyssä, nuotinnuksessa ja sovittamisessa sekä VideoPadin ja Clipchampin käytöstä videoeditoinnin perusteissa.",
 
     projectsTitle: "Projektit",
 
@@ -425,32 +459,50 @@ const translations = {
     hobbySportsItem1: "Fútbol",
     hobbySportsItem2: "Ciclismo",
 
-    skillsTitle: "Habilidades",
-    skillsBadge: "Habilidades técnicas y prácticas",
+    skillsTitle: "Capacidades técnicas y profesionales",
+    skillsHint:
+      "Selecciona una categoría para explorar las capacidades y tecnologías.",
+    skillsClose: "Cerrar",
 
-    skillsProgrammingTitle: "Programación",
+    skillsProgrammingTitle: "Programación y desarrollo web",
     skillsProgrammingText:
-      "Desarrollo mis conocimientos de programación con Python mediante estudios, ejercicios de resolución de problemas y proyectos prácticos como EV Charging Optimizer.",
+      "Experiencia práctica en el desarrollo de aplicaciones web responsivas con HTML, CSS, JavaScript, Bootstrap y Tailwind CSS, complementada con fundamentos de Python, APIs REST y bibliotecas externas de JavaScript.",
 
-    skillsDatabaseTitle: "Bases de Datos",
+    skillsDatabaseTitle: "Bases de datos y sistemas de información",
     skillsDatabaseText:
-      "Experiencia práctica en el diseño de bases de datos relacionales y SQL utilizando MySQL y HeidiSQL, incluyendo JOIN, GROUP BY, constraints y relaciones entre tablas.",
+      "Conocimientos fundamentales de SQL y diseño de bases de datos relacionales, con experiencia práctica en MySQL, HeidiSQL y MySQL Workbench.",
 
-    skillsWebTitle: "Desarrollo Web",
-    skillsWebText:
-      "Desarrollo de sitios web responsivos y multilingües utilizando HTML, CSS, Bootstrap y JavaScript básico, con proyectos publicados mediante GitHub Pages.",
-
-    skillsNetworkTitle: "Redes y Sistemas",
+    skillsNetworkTitle: "Redes e infraestructura informática",
     skillsNetworkText:
-      "Prácticas con Linux, Cisco Packet Tracer y Wireshark, incluyendo direccionamiento IP, DHCP, pruebas de conectividad, herramientas de línea de comandos y configuración básica de firewall con UFW.",
+      "Prácticas académicas de configuración de redes, resolución de problemas de conectividad y análisis del tráfico de red mediante Cisco Packet Tracer y Wireshark.",
 
-    skillsToolsTitle: "Herramientas y Plataformas de Desarrollo",
+    skillsLinuxTitle: "Linux y computación en la nube",
+    skillsLinuxText:
+      "Experiencia práctica con Fedora Linux, Bash y fundamentos de administración de sistemas, servicios en la nube de AWS y despliegue de aplicaciones web mediante Cloudflare.",
+
+    skillsSecurityTitle: "Ciberseguridad",
+    skillsSecurityText:
+      "Conocimientos fundamentales de seguridad informática, con experiencia práctica en desafíos CTF, CyberChef, evaluación de vulnerabilidades y fundamentos de informática forense.",
+
+    skillsDesignTitle: "Diseño de software y servicios",
+    skillsDesignText:
+      "Experiencia práctica académica en metodologías ágiles, ingeniería de requisitos, historias de usuario, diseño de APIs, desarrollo de prototipos y modelado visual con Lucidchart.",
+
+    skillsMarketingTitle: "Marketing digital",
+    skillsMarketingText:
+      "Conocimientos fundamentales de SEO, publicidad digital, inbound marketing y análisis de la competencia, respaldados por cursos y certificaciones de Google y HubSpot.",
+
+    skillsToolsTitle: "Herramientas y plataformas de desarrollo",
     skillsToolsText:
-      "Uso de Git, GitHub, Visual Studio Code y Markdown para desarrollo, control de versiones y documentación, además de experiencia básica con Microsoft Azure.",
+      "Experiencia práctica con Visual Studio Code, Git, GitHub, Node.js, npm, Vite y Markdown para el desarrollo de software, la gestión de dependencias, el control de versiones y la documentación.",
 
-    skillsCreativeTitle: "Herramientas Creativas y Multimedia",
+    skillsBusinessTitle: "Sistemas empresariales y de productividad",
+    skillsBusinessText:
+      "Amplia experiencia profesional con Oracle JD Edwards EnterpriseOne en logística farmacéutica, complementada con experiencia práctica en Microsoft 365 y Windows.",
+
+    skillsCreativeTitle: "Herramientas creativas y multimedia",
     skillsCreativeText:
-      "Experiencia con Cubase y Guitar Pro para producción musical, MIDI, notación y arreglos, además de NCH y VideoPad para edición básica de video y contenido multimedia.",
+      "Experiencia con Cubase y Guitar Pro para producción musical, MIDI, notación y arreglos musicales, además de VideoPad y Clipchamp para edición básica de video.",
 
     projectsTitle: "Proyectos",
 
@@ -536,7 +588,7 @@ const translations = {
     navHome: "Inicio",
     navAbout: "Sobre mí",
     navCourses: "Cursos",
-    navSkills: "Habilidades",
+    navSkills: "Capacidades",
     navProjects: "Proyectos",
     navHobbies: "Aficiones",
     navContact: "Contacto",

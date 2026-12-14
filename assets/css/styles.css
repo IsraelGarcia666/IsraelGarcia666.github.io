@@ -141,10 +141,120 @@ body {
   padding: 1.5rem;
   border: 1px solid var(--border-color);
 }
+
+/* =========================
+   TECHNICAL SKILLS & TOOLS
+========================= */
+
+/* Additional category color identities */
+
+.skill-development {
+  --competency-color: #a8b8cc;
+}
+
+.skill-business {
+  --competency-color: #d5d9c5;
+}
+
+.skill-creative {
+  --competency-color: #7778ff;
+}
+
+/* Skills cards */
+
+#skills .skill-card {
+  background-color: rgba(18, 17, 17, 0.85);
+  color: #dddddd;
+  border: 1px solid color-mix(in srgb, var(--competency-color) 25%, transparent);
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Individual top accent line */
+
+#skills .skill-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--competency-color),
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* Card hover effects */
+
+#skills .skill-card:hover {
+  background-color: rgba(18, 17, 17, 0.95);
+  border-color: var(--competency-color);
+  box-shadow: 0 0 15px
+    color-mix(in srgb, var(--competency-color) 25%, transparent);
+  transform: translateY(-5px);
+}
+
+/* Desktop and tablet headings */
+
+.skill-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+#skills .skill-heading i {
+  color: var(--competency-color);
+  font-size: 1.7rem;
+  flex-shrink: 0;
+}
+
+.skill-title {
+  color: var(--competency-color);
+  font-weight: 600;
+  margin: 0;
+}
+
+.skill-description {
+  color: #dddddd;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+/* Technology logo layout */
+
+.skill-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.75rem 0.5rem;
+}
+
+/* Individual logo and label */
+
+.skill-technology {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 64px;
+  margin: 0;
+  text-align: center;
+}
+
 /* Skill logos */
+
 .skill-logo {
-  height: 64px;
+  height: 20px;
   width: auto;
+  max-width: 100%;
   object-fit: contain;
   opacity: 0.9;
   transition:
@@ -153,22 +263,150 @@ body {
 }
 
 .skill-logo:hover {
-  transform: scale(1.25);
+  transform: scale(1.15);
   opacity: 1;
 }
 
+/* Optional individual size adjustments */
+
 .skill-logo.logo-small {
-  height: 52px;
+  height: 16px;
 }
 
 .skill-logo.logo-large {
-  height: 72px;
+  height: 24px;
 }
 
-#skills .card {
-  background-color: rgba(22, 26, 32, 0.65);
-  color: #222426;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+/* Technology names */
+
+.skill-technology figcaption {
+  color: #dddddd;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile instructions */
+
+/* Shared mobile interaction hints */
+
+.competency-hint,
+.skills-hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(18, 17, 17, 0.85);
+  border-left: 3px solid #11b502;
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: #dddddd;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.competency-hint i,
+.skills-hint i {
+  color: #11b502;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+/* Mobile interactive tiles */
+
+.skill-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 135px;
+  height: 100%;
+  padding: 1rem 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  color: var(--competency-color);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+}
+
+#skills .skill-tile i {
+  color: var(--competency-color);
+  font-size: 2rem;
+}
+
+.skill-tile:active {
+  background: color-mix(in srgb, var(--competency-color) 10%, transparent);
+}
+
+.skill-tile:focus-visible {
+  outline: 2px solid var(--competency-color);
+  outline-offset: -3px;
+}
+
+/* Mobile-specific adjustments */
+
+@media (max-width: 767.98px) {
+  #skills .skill-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================
+   SKILLS DETAILS MODAL
+========================= */
+
+#skillsModal {
+  --competency-color: #11b502;
+}
+
+#skillsModal .modal-content {
+  background-color: var(--bg-color);
+  color: #dddddd;
+  border: 1px solid var(--competency-color);
+  border-radius: 12px;
+}
+
+#skillsModal .modal-title {
+  color: var(--competency-color);
+  font-weight: 600;
+}
+
+#skillsModal .modal-header,
+#skillsModal .modal-footer {
+  border-color: var(--border-color);
+}
+
+#skillsModal .modal-body {
+  line-height: 1.65;
+}
+
+#skillsModal .modal-body p {
+  margin-bottom: 1.5rem;
+}
+
+#skillsModal .skill-technologies {
+  padding: 0.5rem 0;
+}
+
+.skill-close {
+  color: #dddddd;
+  border: 1px solid var(--competency-color);
+}
+
+.skill-close:hover,
+.skill-close:focus-visible {
+  color: #dddddd;
+  border-color: var(--competency-color);
+  background-color: color-mix(
+    in srgb,
+    var(--competency-color) 12%,
+    transparent
+  );
 }
 
 /* Dark progress bar background */
@@ -472,13 +710,6 @@ body {
   border: 1px solid rgba(0, 255, 100, 0.25);
 }
 
-/* Slightly smaller on very small screens */
-@media (max-width: 576px) {
-  .skill-logo {
-    height: 46px;
-  }
-}
-
 /* Text inside cards (important fix) */
 .section-card p {
   color: var(--text-color);
@@ -628,11 +859,6 @@ img {
 
 .competency-description {
   margin-bottom: 0;
-}
-
-.competency-hint {
-  color: var(--muted-text);
-  font-size: 0.9rem;
 }
 
 /* Interactive mobile tiles */

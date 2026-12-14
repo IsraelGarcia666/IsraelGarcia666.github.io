@@ -123,3 +123,54 @@ competencyModal?.addEventListener("hide.bs.modal", () => {
     focusedElement.blur();
   }
 });
+
+// =========================
+// SKILLS DETAILS MODAL
+// =========================
+
+const skillsModal = document.getElementById("skillsModal");
+
+skillsModal?.addEventListener("show.bs.modal", (event) => {
+  const button = event.relatedTarget;
+  const card = button?.closest(".skill-card");
+
+  if (!card) return;
+
+  // Retrieve the category identity color
+  const skillColor = getComputedStyle(card)
+    .getPropertyValue("--competency-color")
+    .trim();
+
+  skillsModal.style.setProperty("--competency-color", skillColor);
+
+  // Retrieve the selected category content
+  const title = card.querySelector(".skill-title");
+  const description = card.querySelector(".skill-description");
+  const technologies = card.querySelector(".skill-technologies");
+
+  // Retrieve the modal elements
+  const modalTitle = document.getElementById("skillsModalTitle");
+  const modalText = document.getElementById("skillsModalText");
+  const modalTechnologies = document.getElementById("skillsModalTechnologies");
+
+  // Preserve multilingual functionality
+  modalTitle.dataset.i18n = title.dataset.i18n;
+  modalText.dataset.i18n = description.dataset.i18n;
+
+  modalTitle.textContent = title.textContent;
+  modalText.textContent = description.textContent;
+
+  // Copy the technology logos and their labels
+  modalTechnologies.replaceChildren(
+    ...Array.from(technologies.children, (element) => element.cloneNode(true)),
+  );
+});
+
+// Prevent accessibility warnings when closing the modal
+skillsModal?.addEventListener("hide.bs.modal", () => {
+  const focusedElement = document.activeElement;
+
+  if (skillsModal.contains(focusedElement)) {
+    focusedElement.blur();
+  }
+});

@@ -229,8 +229,10 @@
   </div>
 
   <!-- Mobile instructions -->
-  <p class="competency-hint d-md-none text-center"
-     data-i18n="competencyHint"></p>
+  <p class="competency-hint d-md-none">
+  <i class="bi bi-hand-index-thumb" aria-hidden="true"></i>
+  <span data-i18n="competencyHint"></span>
+</p>
 
   <div class="row g-3">
 
@@ -488,183 +490,605 @@
 </div>
 
 <!-- SKILLS -->
-<div class="row mb-5" id="skills">
-  <div class="col-12 col-lg-10 mx-auto">
-    <div class="section-card p-4">
 
-      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
-        <h2 class="fw-bold mb-0" data-i18n="skillsTitle"></h2>
-        <span class="badge rounded-pill text-bg-primary" data-i18n="skillsBadge"></span>
+<!-- =========================
+     TECHNICAL SKILLS & TOOLS
+========================== -->
+
+<section id="skills" class="container my-5">
+
+  <div class="section-title-box text-center mb-4">
+    <h2 data-i18n="skillsTitle"></h2>
+  </div>
+
+  <p class="skills-hint d-md-none">
+  <i class="bi bi-hand-index-thumb" aria-hidden="true"></i>
+  <span data-i18n="skillsHint"></span>
+</p>
+
+  <div class="row g-3">
+
+    <!-- Programming & Web Development -->
+
+    <div class="col-6 col-md-12">
+      <article class="card skill-card competency-programming h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-code-slash" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsProgrammingTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsProgrammingText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/python-logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Python</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/JS_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>JavaScript</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/html-logo2.png"
+                   alt="" class="skill-logo">
+              <figcaption>HTML5</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/css_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>CSS3</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/bootstrap-logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Bootstrap</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Tailwind_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Tailwind CSS</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Jquery_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>jQuery</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/ThreeJs_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Three.js</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/ChartJs_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Chart.js</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Streamlit_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Streamlit</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-code-slash" aria-hidden="true"></i>
+          <span data-i18n="skillsProgrammingTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Databases & Information Systems -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-database h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-database" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsDatabaseTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsDatabaseText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/MySQL_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>MySQL</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/HeidiS_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>HeidiSQL</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Workbench_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>MySQL Workbench</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-database" aria-hidden="true"></i>
+          <span data-i18n="skillsDatabaseTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Networking & IT Infrastructure -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-network h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-diagram-3" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsNetworkTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsNetworkText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Cisco_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Cisco Packet Tracer</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Wireshark_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Wireshark</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-diagram-3" aria-hidden="true"></i>
+          <span data-i18n="skillsNetworkTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Linux & Cloud Computing -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-linux h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-cloud" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsLinuxTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsLinuxText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Linux-logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Linux</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Fedora_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Fedora</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Bash_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Bash</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Aws_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>AWS</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Cloudfare_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Cloudflare</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-cloud" aria-hidden="true"></i>
+          <span data-i18n="skillsLinuxTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Cybersecurity -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-security h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsSecurityTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsSecurityText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/CyberChef_logo.jpg"
+                   alt="" class="skill-logo">
+              <figcaption>CyberChef</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-shield-check" aria-hidden="true"></i>
+          <span data-i18n="skillsSecurityTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Software & Service Design -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-design h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-ui-checks-grid" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsDesignTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsDesignText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Lucidchart_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Lucidchart</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-ui-checks-grid" aria-hidden="true"></i>
+          <span data-i18n="skillsDesignTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Digital Marketing -->
+
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="card skill-card competency-marketing h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsMarketingTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsMarketingText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/GoogleAds_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Google Ads</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/HubSpot_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>HubSpot</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+          <span data-i18n="skillsMarketingTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Development Tools & Platforms -->
+
+    <div class="col-6 col-md-12">
+      <article class="card skill-card skill-development h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-terminal" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsToolsTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsToolsText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/VScode_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>VS Code</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Git_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Git</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/github-logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>GitHub</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/NodeJS_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Node.js</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/npm_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>npm</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Vite_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Vite</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-terminal" aria-hidden="true"></i>
+          <span data-i18n="skillsToolsTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Business & Productivity Systems -->
+
+    <div class="col-6 col-md-6">
+      <article class="card skill-card skill-business h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-briefcase" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsBusinessTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsBusinessText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Oracle_logo.jpg"
+                   alt="" class="skill-logo">
+              <figcaption>JD Edwards EnterpriseOne</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Microsoft365_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Microsoft 365</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Windows11_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Windows 11</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-briefcase" aria-hidden="true"></i>
+          <span data-i18n="skillsBusinessTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Creative & Media Tools -->
+
+    <div class="col-6 col-md-6">
+      <article class="card skill-card skill-creative h-100">
+
+        <div class="card-body d-none d-md-flex flex-column">
+
+          <div class="skill-heading">
+            <i class="bi bi-music-note-beamed" aria-hidden="true"></i>
+            <h3 class="skill-title h5"
+                data-i18n="skillsCreativeTitle"></h3>
+          </div>
+
+          <p class="skill-description"
+             data-i18n="skillsCreativeText"></p>
+
+          <div class="skill-technologies mt-auto">
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Cubase_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Cubase</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Guitar_Pro-icon.png"
+                   alt="" class="skill-logo">
+              <figcaption>Guitar Pro</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/videoPad-logo.jpg"
+                   alt="" class="skill-logo">
+              <figcaption>VideoPad</figcaption>
+            </figure>
+
+            <figure class="skill-technology">
+              <img src="assets/images/logos/Clipchamp_logo.png"
+                   alt="" class="skill-logo">
+              <figcaption>Clipchamp</figcaption>
+            </figure>
+
+          </div>
+        </div>
+
+        <button type="button"
+                class="skill-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#skillsModal">
+          <i class="bi bi-music-note-beamed" aria-hidden="true"></i>
+          <span data-i18n="skillsCreativeTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================
+     SKILLS DETAILS MODAL
+========================== -->
+
+<div class="modal fade"
+     id="skillsModal"
+     tabindex="-1"
+     aria-labelledby="skillsModalTitle"
+     aria-describedby="skillsModalText"
+     aria-hidden="true">
+
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="skillsModalTitle"></h2>
       </div>
 
-      <div class="row g-3 align-items-stretch">
+      <div class="modal-body">
 
-        <!-- Programming -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
+        <p id="skillsModalText"></p>
 
-              <h5 class="card-title" data-i18n="skillsProgrammingTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsProgrammingText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3">
-                <img src="assets/images/logos/python-logo.png"
-                     alt="Python"
-                     class="skill-logo logo-large">
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Databases -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
-
-              <h5 class="card-title" data-i18n="skillsDatabaseTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsDatabaseText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3">
-                <img src="assets/images/logos/mysql-logo.png"
-                     alt="MySQL"
-                     class="skill-logo logo-small">
-
-                <img src="assets/images/logos/heidisql-logo.png"
-                     alt="HeidiSQL"
-                     class="skill-logo">
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Web Development -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
-
-              <h5 class="card-title" data-i18n="skillsWebTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsWebText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3 flex-wrap">
-                <img src="assets/images/logos/html-logo2.png"
-                     alt="HTML"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/css_logo.png"
-                     alt="CSS"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/bootstrap-logo.png"
-                     alt="Bootstrap"
-                     class="skill-logo">
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Networks & Systems -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
-
-              <h5 class="card-title" data-i18n="skillsNetworkTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsNetworkText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3 flex-wrap">
-                <img src="assets/images/logos/linux-logo.jpg"
-                     alt="Linux"
-                     class="skill-logo logo-small">
-
-                <img src="assets/images/logos/cisco-logo.jpg"
-                     alt="Cisco"
-                     class="skill-logo logo-small">
-
-                <img src="assets/images/logos/wireshark-logo.png"
-                     alt="Wireshark"
-                     class="skill-logo">
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Development Tools & Platforms -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
-
-              <h5 class="card-title" data-i18n="skillsToolsTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsToolsText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3 flex-wrap">
-                <img src="assets/images/logos/github-logo.png"
-                     alt="GitHub"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/visual-studio-logo.png"
-                     alt="Visual Studio Code"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/azure-logo.png"
-                     alt="Microsoft Azure"
-                     class="skill-logo">
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Creative & Media -->
-        <div class="col-12 col-sm-6 col-lg-4">
-          <div class="card h-100">
-            <div class="card-body d-flex flex-column">
-
-              <h5 class="card-title" data-i18n="skillsCreativeTitle"></h5>
-
-              <p class="card-text text-muted"
-                 data-i18n="skillsCreativeText"></p>
-
-              <div class="mt-auto d-flex justify-content-center gap-3 flex-wrap">
-                <img src="assets/images/logos/cubase-icon.jpg"
-                     alt="Cubase"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/Guitar_Pro-icon.png"
-                     alt="Guitar Pro"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/NCH-logo.png"
-                     alt="NCH Software"
-                     class="skill-logo">
-
-                <img src="assets/images/logos/videoPad-logo.jpg"
-                     alt="VideoPad"
-                     class="skill-logo">
-              </div>
-
-            </div>
-          </div>
-        </div>
+        <div id="skillsModalTechnologies"
+             class="skill-technologies"></div>
 
       </div>
+
+      <div class="modal-footer">
+        <button type="button"
+                class="btn skill-close"
+                data-bs-dismiss="modal"
+                data-i18n="skillsClose">
+        </button>
+      </div>
+
     </div>
   </div>
 </div>
