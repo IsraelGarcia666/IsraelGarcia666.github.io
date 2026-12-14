@@ -216,89 +216,236 @@
 
 </section>
 
+
+<!-- =========================
+     APPLIED LEARNING & COMPETENCIES
+========================== -->
+
+
 <section id="courses" class="container my-5">
 
-  <!-- Section Title (now inside a box) -->
   <div class="section-title-box text-center mb-4">
-    <h2 data-i18n="coursesTitle">Courses & Practical Learning</h2>
+    <h2 data-i18n="coursesTitle"></h2>
   </div>
 
-  <div class="row g-4">
+  <!-- Mobile instructions -->
+  <p class="competency-hint d-md-none text-center"
+     data-i18n="competencyHint"></p>
 
-    <!-- Python -->
-<div class="col-md-6">
-  <div class="course-card h-100">
-    <h5 class="course-title" data-i18n="coursePythonTitle">
-      Programming with Python
-    </h5>
-    <p data-i18n="coursePythonText">
-      Python programming fundamentals and practical projects
-    </p>
-  </div>
-</div>
+  <div class="row g-3">
 
-    <!-- SQL -->
-    <div class="col-md-6">
-      <div class="course-card h-100">
-        <h5 class="course-title" data-i18n="courseSqlTitle">
-          Database Design & SQL
-        </h5>
-        <p data-i18n="courseSqlText">
-          SQL skills and database design
-        </p>
-      </div>
+    <!-- Programming & Web Development -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-programming h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-code-slash" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyProgrammingTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyProgrammingText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-code-slash" aria-hidden="true"></i>
+          <span data-i18n="competencyProgrammingTitle"></span>
+        </button>
+
+      </article>
     </div>
 
-    <!-- Networking -->
-    <div class="col-md-6">
-      <div class="course-card h-100">
-        <h5 class="course-title" data-i18n="courseNetTitle">
-          Networking Fundamentals
-        </h5>
-        <p data-i18n="courseNetText">
-          Networking skills and configuration
-        </p>
-      </div>
+    <!-- Databases & Information Systems -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-database h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-database" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyDatabaseTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyDatabaseText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-database" aria-hidden="true"></i>
+          <span data-i18n="competencyDatabaseTitle"></span>
+        </button>
+
+      </article>
     </div>
 
-    <!-- Linux -->
-    <div class="col-md-6">
-      <div class="course-card h-100">
-        <h5 class="course-title" data-i18n="courseLinuxTitle">
-          Linux & System Administration
-        </h5>
-        <p data-i18n="courseLinuxText">
-          Linux command line and system basics
-        </p>
-      </div>
+    <!-- Networking & IT Infrastructure -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-network h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-diagram-3" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyNetworkTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyNetworkText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-diagram-3" aria-hidden="true"></i>
+          <span data-i18n="competencyNetworkTitle"></span>
+        </button>
+
+      </article>
     </div>
 
-    <!-- Web Dev -->
-    <div class="col-md-6">
-      <div class="course-card h-100">
-        <h5 class="course-title" data-i18n="courseWebTitle">
-          Web Development
-        </h5>
-        <p data-i18n="courseWebText">
-          Building responsive websites
-        </p>
-      </div>
+    <!-- Linux & Cloud Computing -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-linux h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-cloud" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyLinuxTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyLinuxText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-cloud" aria-hidden="true"></i>
+          <span data-i18n="competencyLinuxTitle"></span>
+        </button>
+
+      </article>
     </div>
 
-    <!-- ICT Infrastructure & Cloud -->
-<div class="col-md-6">
-  <div class="course-card h-100">
-    <h5 class="course-title" data-i18n="courseCloudTitle">
-      ICT Infrastructure & Cloud
-    </h5>
-    <p data-i18n="courseCloudText">
-      ICT infrastructure and cloud fundamentals
-    </p>
-  </div>
-</div>
+    <!-- Cybersecurity -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-security h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencySecurityTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencySecurityText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-shield-check" aria-hidden="true"></i>
+          <span data-i18n="competencySecurityTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Software & Service Design -->
+    <div class="col-6 col-md-6 col-lg-4">
+      <article class="course-card competency-card competency-design h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-ui-checks-grid" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyDesignTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyDesignText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-ui-checks-grid" aria-hidden="true"></i>
+          <span data-i18n="competencyDesignTitle"></span>
+        </button>
+
+      </article>
+    </div>
+
+    <!-- Digital Marketing -->
+    <div class="col-6 col-md-12">
+      <article class="course-card competency-card competency-marketing h-100">
+
+        <div class="d-none d-md-block">
+          <div class="competency-heading">
+            <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+            <h3 class="course-title h5"
+                data-i18n="competencyMarketingTitle"></h3>
+          </div>
+          <p class="competency-description"
+             data-i18n="competencyMarketingText"></p>
+        </div>
+
+        <button type="button"
+                class="competency-tile d-md-none"
+                data-bs-toggle="modal"
+                data-bs-target="#competencyModal">
+          <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+          <span data-i18n="competencyMarketingTitle"></span>
+        </button>
+
+      </article>
+    </div>
 
   </div>
 </section>
+
+
+<!-- COMPETENCY DETAILS MODAL -->
+<div class="modal fade"
+     id="competencyModal"
+     tabindex="-1"
+     aria-labelledby="competencyModalTitle"
+     aria-describedby="competencyModalText"
+     aria-hidden="true">
+
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title fs-5"
+            id="competencyModalTitle"></h2>
+      </div>
+
+      <div class="modal-body">
+        <p id="competencyModalText"></p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button"
+                class="btn competency-close"
+                data-bs-dismiss="modal"
+                data-i18n="competencyClose">
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
 
 <!-- HOBBIES -->
 <div class="row mb-5" id="hobbies">

@@ -65,7 +65,7 @@ body {
   margin: 0 auto 50px auto; /* centers horizontally */
   padding: 16px 32px; /* more breathing */
 
-  background: rgba(14, 14, 14, 0.5);
+  background: rgba(14, 14, 14, 0.85);
   border: 1px solid rgba(6, 164, 59, 0.4);
   border-radius: 10px;
 
@@ -80,7 +80,7 @@ body {
    COURSE CARD
 ========================= */
 .course-card {
-  background: rgba(18, 17, 17, 0.6); /* transparency */
+  background: rgba(18, 17, 17, 0.85); /* transparency */
   border: 1px solid rgba(0, 255, 100, 0.2);
   border-radius: 12px;
 
@@ -99,6 +99,7 @@ body {
   transform: translateY(-5px);
   border-color: rgba(0, 255, 100, 0.6);
   box-shadow: 0 0 15px rgba(0, 255, 100, 0.2);
+  background: rgba(18, 17, 17, 0.95);
 }
 
 /* Top green line accent */
@@ -199,7 +200,7 @@ body {
 }
 
 .project-card {
-  background: rgba(14, 14, 14, 0.55);
+  background: rgba(14, 14, 14, 0.85);
   border: 1px solid rgba(0, 255, 100, 0.25);
   border-radius: 12px;
   padding: 1.5rem;
@@ -214,6 +215,7 @@ body {
   transform: translateY(-5px);
   border-color: rgba(0, 255, 100, 0.65);
   box-shadow: 0 0 15px rgba(0, 255, 100, 0.15);
+  background: rgba(14, 14, 14, 0.95);
 }
 
 .project-title {
@@ -618,4 +620,242 @@ img {
 .section-card .academic-stat p {
   margin-bottom: 0;
   font-size: 0.9rem;
+}
+
+/* =========================
+   APPLIED LEARNING & COMPETENCIES
+========================= */
+
+.competency-description {
+  margin-bottom: 0;
+}
+
+.competency-hint {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+
+/* Interactive mobile tiles */
+
+.competency-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 135px;
+  height: 100%;
+  padding: 1rem 0.5rem;
+
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+
+  color: #dddddd;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+}
+
+.competency-tile i {
+  color: #11b502;
+  font-size: 2rem;
+}
+
+.competency-tile:active {
+  background: rgba(0, 255, 100, 0.08);
+}
+
+.competency-tile:focus-visible {
+  outline: 2px solid #11b502;
+  outline-offset: -3px;
+}
+
+/* Mobile-specific adjustments */
+
+@media (max-width: 767.98px) {
+  #courses .competency-card {
+    padding: 0;
+  }
+
+  #courses .competency-card:hover {
+    transform: none;
+  }
+
+  #courses .competency-card::before {
+    pointer-events: none;
+  }
+}
+
+/* Competency details modal */
+
+#competencyModal .modal-content {
+  background-color: var(--bg-color);
+  color: #dddddd;
+
+  border: 1px solid rgba(0, 255, 100, 0.4);
+  border-radius: 12px;
+}
+
+#competencyModal .modal-title {
+  color: #11b502;
+  font-weight: 600;
+}
+
+#competencyModal .modal-header,
+#competencyModal .modal-footer {
+  border-color: var(--border-color);
+}
+
+#competencyModal .modal-body {
+  line-height: 1.65;
+}
+
+#competencyModal .modal-body p {
+  margin-bottom: 0;
+}
+
+.competency-close {
+  color: #dddddd;
+  border: 1px solid rgba(0, 255, 100, 0.4);
+}
+
+.competency-close:hover,
+.competency-close:focus-visible {
+  color: #dddddd;
+  background-color: rgba(0, 255, 100, 0.12);
+  border-color: #11b502;
+}
+
+/* =========================
+   COMPETENCY COLOR IDENTITIES
+========================= */
+
+/* Individual identity colors */
+
+.competency-programming {
+  --competency-color: #4dabf7;
+}
+
+.competency-database {
+  --competency-color: #f3ab24;
+}
+
+.competency-network {
+  --competency-color: #26c6da;
+}
+
+.competency-linux {
+  --competency-color: #b39ddb;
+}
+
+.competency-security {
+  --competency-color: #ef5350;
+}
+
+.competency-design {
+  --competency-color: #66bb6a;
+}
+
+.competency-marketing {
+  --competency-color: #ff8c42;
+}
+
+/* Individual card borders */
+
+.competency-card {
+  border-color: color-mix(in srgb, var(--competency-color) 25%, transparent);
+}
+
+/* Desktop and tablet heading layout */
+
+.competency-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Desktop and tablet icons */
+
+.competency-heading i {
+  color: var(--competency-color);
+  font-size: 1.7rem;
+  flex-shrink: 0;
+}
+
+/* Desktop and tablet titles */
+
+.competency-card .course-title {
+  color: var(--competency-color);
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual top accent line */
+
+.competency-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--competency-color),
+    transparent
+  );
+}
+
+/* Individual hover effects */
+
+.competency-card:hover {
+  border-color: var(--competency-color);
+
+  box-shadow: 0 0 15px
+    color-mix(in srgb, var(--competency-color) 25%, transparent);
+}
+
+/* Mobile icons and titles */
+
+.competency-card .competency-tile,
+.competency-card .competency-tile i {
+  color: var(--competency-color);
+}
+
+.competency-card .competency-tile:active {
+  background: color-mix(in srgb, var(--competency-color) 10%, transparent);
+}
+
+.competency-card .competency-tile:focus-visible {
+  outline-color: var(--competency-color);
+}
+
+/* Individual modal colors */
+
+#competencyModal {
+  --competency-color: #11b502;
+}
+
+#competencyModal .modal-content {
+  border-color: var(--competency-color);
+}
+
+#competencyModal .modal-title {
+  color: var(--competency-color);
+}
+
+#competencyModal .competency-close {
+  border-color: var(--competency-color);
+}
+
+#competencyModal .competency-close:hover,
+#competencyModal .competency-close:focus-visible {
+  border-color: var(--competency-color);
+
+  background-color: color-mix(
+    in srgb,
+    var(--competency-color) 12%,
+    transparent
+  );
 }

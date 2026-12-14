@@ -19,31 +19,40 @@ const translations = {
     academicSemesters: "Semesters completed",
     academicTopGrades: "Autumn courses graded 5/5",
 
-    coursesTitle: "Courses & Practical Learning",
+    // Applied Learning & Competencies
 
-    coursePythonTitle: "Programming with Python",
-    coursePythonText:
-      "Developed Python programming fundamentals through practical exercises using conditions, loops, lists, functions, and problem-solving. Applied this learning in projects such as the EV Charging Optimizer.",
+    coursesTitle: "Applied Learning & Competencies",
 
-    courseSqlTitle: "Database Design & SQL",
-    courseSqlText:
-      "Designed relational databases and applied SQL queries (JOIN, GROUP BY, constraints) in a practical Artist–Fan platform project.",
+    competencyHint: "Tap a competency to explore",
+    competencyClose: "Back to competencies",
 
-    courseNetTitle: "Networking Fundamentals",
-    courseNetText:
-      "Practiced network configuration and troubleshooting. Example: IP addressing and connectivity testing using Cisco Packet Tracer.",
+    competencyProgrammingTitle: "Programming & Web Development",
+    competencyProgrammingText:
+      "Developed Python and JavaScript fundamentals through practical projects, including responsive web applications, DOM manipulation, REST API integration and external JavaScript libraries.",
 
-    courseLinuxTitle: "Linux & System Administration",
-    courseLinuxText:
-      "Worked with Linux command line and system configuration. Example: Configured firewall rules using UFW.",
+    competencyDatabaseTitle: "Databases & Information Systems",
+    competencyDatabaseText:
+      "Applied relational database design and SQL fundamentals, including queries, joins, views and constraints, in practical database development projects.",
 
-    courseWebTitle: "Web Development",
-    courseWebText:
-      "Built responsive websites using HTML, CSS, and Bootstrap. Example: Developed a multilingual portfolio with dark theme.",
+    competencyNetworkTitle: "Networking & IT Infrastructure",
+    competencyNetworkText:
+      "Developed foundational knowledge of TCP/IP, DNS, DHCP and NAT through network configuration, troubleshooting and traffic analysis using Cisco Packet Tracer and Wireshark.",
 
-    courseCloudTitle: "ICT Infrastructure & Cloud",
-    courseCloudText:
-      "Learned the fundamentals of ICT infrastructure, cloud services, and client-server environments, including basic experience with Microsoft Azure.",
+    competencyLinuxTitle: "Linux & Cloud Computing",
+    competencyLinuxText:
+      "Gained practical experience with Fedora Linux, Bash and system administration fundamentals, complemented by AWS cloud exercises involving EC2, VPCs and security groups.",
+
+    competencySecurityTitle: "Cybersecurity",
+    competencySecurityText:
+      "Developed information security fundamentals through CTF challenges, vulnerability assessment, network traffic analysis and introductory digital forensics exercises.",
+
+    competencyDesignTitle: "Software & Service Design",
+    competencyDesignText:
+      "Applied Agile fundamentals, requirements engineering, product vision, user stories, backlog management, API design, prototyping and user-centered design in collaborative academic projects.",
+
+    competencyMarketingTitle: "Digital Marketing",
+    competencyMarketingText:
+      "Developed foundational knowledge of SEO, digital advertising, inbound marketing, customer experience and competitor analysis through coursework and practical exercises.",
 
     hobbiesTitle: "Hobbies",
     hobbyMusicTitle: "Music",
@@ -189,31 +198,40 @@ const translations = {
     academicSemesters: "Suoritetut lukukaudet",
     academicTopGrades: "Syksyn opintojaksot arvosanalla 5/5",
 
-    coursesTitle: "Kurssit ja käytännön oppiminen",
+    // Applied Learning & Competencies
 
-    coursePythonTitle: "Ohjelmointi Pythonilla",
-    coursePythonText:
-      "Kehitin Python-ohjelmoinnin perusteita käytännön harjoituksissa käyttäen ehtolauseita, silmukoita, listoja ja funktioita sekä harjoittelemalla ongelmanratkaisua. Sovelsin oppimaani projekteissa, kuten EV Charging Optimizer -sovelluksessa.",
+    coursesTitle: "Käytännön oppiminen ja osaaminen",
 
-    courseSqlTitle: "Tietokantojen suunnittelu ja SQL",
-    courseSqlText:
-      "Suunnittelin relaatiotietokantoja ja käytin SQL-kyselyitä (JOIN, GROUP BY, rajoitteet) käytännön Artist–Fan -projektissa.",
+    competencyHint: "Tutustu osaamisalueisiin napauttamalla",
+    competencyClose: "Takaisin osaamisalueisiin",
 
-    courseNetTitle: "Verkkojen perusteet",
-    courseNetText:
-      "Harjoittelin verkon konfigurointia ja vianmääritystä. Esimerkki: IP-osoitteiden määrittely ja yhteyksien testaus Cisco Packet Tracerilla.",
+    competencyProgrammingTitle: "Ohjelmointi ja verkkokehitys",
+    competencyProgrammingText:
+      "Kehitin Pythonin ja JavaScriptin perustaitoja käytännön projekteissa, joissa hyödynsin responsiivisia verkkosovelluksia, DOM-käsittelyä, REST-rajapintoja ja ulkoisia JavaScript-kirjastoja.",
 
-    courseLinuxTitle: "Linux ja järjestelmänhallinta",
-    courseLinuxText:
-      "Työskentelin Linuxin komentorivillä ja järjestelmän asetusten kanssa. Esimerkki: palomuurisääntöjen määrittely UFW:llä.",
+    competencyDatabaseTitle: "Tietokannat ja tietojärjestelmät",
+    competencyDatabaseText:
+      "Sovelsin relaatiotietokantojen suunnittelua ja SQL:n perusteita, kuten kyselyitä, liitoksia, näkymiä ja rajoitteita, käytännön tietokantaprojekteissa.",
 
-    courseWebTitle: "Web-kehitys",
-    courseWebText:
-      "Rakensin responsiivisia verkkosivustoja HTML:llä, CSS:llä ja Bootstrapilla. Esimerkki: monikielinen portfolio tummalla teemalla.",
+    competencyNetworkTitle: "Tietoverkot ja IT-infrastruktuuri",
+    competencyNetworkText:
+      "Kehitin TCP/IP:n, DNS:n, DHCP:n ja NAT:n perustuntemusta verkkojen konfiguroinnin, vianmäärityksen ja verkkoliikenteen analysoinnin avulla käyttäen Cisco Packet Traceria ja Wiresharkia.",
 
-    courseCloudTitle: "ICT-infrastruktuuri ja pilvipalvelut",
-    courseCloudText:
-      "Opiskelin ICT-infrastruktuurin, pilvipalveluiden ja asiakas-palvelinympäristöjen perusteita sekä sain perustason kokemusta Microsoft Azuresta.",
+    competencyLinuxTitle: "Linux ja pilvipalvelut",
+    competencyLinuxText:
+      "Hankin käytännön kokemusta Fedora Linuxista, Bashista ja järjestelmänhallinnan perusteista. Täydensin osaamistani AWS-pilvipalveluharjoituksilla, joissa käsiteltiin EC2-palveluita, VPC-verkkoja ja suojausryhmiä.",
+
+    competencySecurityTitle: "Kyberturvallisuus",
+    competencySecurityText:
+      "Kehitin tietoturvan perustaitoja CTF-haasteiden, haavoittuvuuksien arvioinnin, verkkoliikenteen analysoinnin ja digitaalisen forensiikan perusteiden harjoitusten avulla.",
+
+    competencyDesignTitle: "Ohjelmisto- ja palvelumuotoilu",
+    competencyDesignText:
+      "Sovelsin ketterän kehityksen perusteita, vaatimusmäärittelyä, tuotevisiota, käyttäjätarinoita, kehitysjonon hallintaa, rajapintojen suunnittelua, prototypointia ja käyttäjälähtöistä suunnittelua yhteisissä opiskeluprojekteissa.",
+
+    competencyMarketingTitle: "Digitaalinen markkinointi",
+    competencyMarketingText:
+      "Kehitin hakukoneoptimoinnin, digitaalisen mainonnan, inbound-markkinoinnin, asiakaskokemuksen ja kilpailija-analyysin perustaitoja opintojen ja käytännön harjoitusten kautta.",
 
     hobbiesTitle: "Harrastukset",
     hobbyMusicTitle: "Musiikki",
@@ -361,31 +379,40 @@ const translations = {
     academicSemesters: "Semestres completados",
     academicTopGrades: "Materias de otoño con calificación de 5/5",
 
-    coursesTitle: "Cursos y Aprendizaje Práctico",
+    // Applied Learning & Competencies
 
-    coursePythonTitle: "Programación con Python",
-    coursePythonText:
-      "Desarrollé fundamentos de programación con Python mediante ejercicios prácticos utilizando condicionales, bucles, listas y funciones, además de practicar la resolución de problemas. Apliqué estos conocimientos en proyectos como EV Charging Optimizer.",
+    coursesTitle: "Aprendizaje aplicado y competencias",
 
-    courseSqlTitle: "Diseño de Bases de Datos y SQL",
-    courseSqlText:
-      "Diseño de bases de datos relacionales y uso de consultas SQL (JOIN, GROUP BY, constraints) en un proyecto de plataforma artista-fan.",
+    competencyHint: "Selecciona una competencia para conocer más",
+    competencyClose: "Volver a las competencias",
 
-    courseNetTitle: "Fundamentos de Redes",
-    courseNetText:
-      "Configuración y solución de problemas de red. Ejemplo: direccionamiento IP y pruebas en Cisco Packet Tracer.",
+    competencyProgrammingTitle: "Programación y desarrollo web",
+    competencyProgrammingText:
+      "Desarrollé conocimientos fundamentales de Python y JavaScript mediante proyectos prácticos, incluyendo aplicaciones web responsivas, manipulación del DOM, integración de API REST y bibliotecas externas de JavaScript.",
 
-    courseLinuxTitle: "Linux y Administración de Sistemas",
-    courseLinuxText:
-      "Uso de línea de comandos y configuración del sistema. Ejemplo: reglas de firewall con UFW.",
+    competencyDatabaseTitle: "Bases de datos y sistemas de información",
+    competencyDatabaseText:
+      "Apliqué el diseño de bases de datos relacionales y los fundamentos de SQL, incluyendo consultas, uniones, vistas y restricciones, en proyectos prácticos de desarrollo de bases de datos.",
 
-    courseWebTitle: "Desarrollo Web",
-    courseWebText:
-      "Creación de sitios web responsivos con HTML, CSS y Bootstrap. Ejemplo: portafolio multilenguaje con tema oscuro.",
+    competencyNetworkTitle: "Redes e infraestructura de TI",
+    competencyNetworkText:
+      "Desarrollé conocimientos fundamentales de TCP/IP, DNS, DHCP y NAT mediante la configuración de redes, la resolución de problemas y el análisis del tráfico utilizando Cisco Packet Tracer y Wireshark.",
 
-    courseCloudTitle: "Infraestructura TIC y Servicios en la Nube",
-    courseCloudText:
-      "Aprendí los fundamentos de infraestructura TIC, servicios en la nube y entornos cliente-servidor, incluyendo experiencia básica con Microsoft Azure.",
+    competencyLinuxTitle: "Linux y computación en la nube",
+    competencyLinuxText:
+      "Adquirí experiencia práctica con Fedora Linux, Bash y los fundamentos de administración de sistemas, complementada con ejercicios de servicios en la nube de AWS utilizando EC2, VPC y grupos de seguridad.",
+
+    competencySecurityTitle: "Ciberseguridad",
+    competencySecurityText:
+      "Desarrollé conocimientos fundamentales de seguridad informática mediante desafíos CTF, evaluación de vulnerabilidades, análisis de tráfico de red y ejercicios introductorios de informática forense.",
+
+    competencyDesignTitle: "Diseño de software y servicios",
+    competencyDesignText:
+      "Apliqué fundamentos de metodologías ágiles, ingeniería de requisitos, visión del producto, historias de usuario, gestión del backlog, diseño de API, prototipado y diseño centrado en el usuario en proyectos académicos colaborativos.",
+
+    competencyMarketingTitle: "Marketing digital",
+    competencyMarketingText:
+      "Desarrollé conocimientos fundamentales de posicionamiento en buscadores (SEO), publicidad digital, inbound marketing, experiencia del cliente y análisis de la competencia mediante cursos y ejercicios prácticos.",
 
     hobbiesTitle: "Hobbies",
     hobbyMusicTitle: "Música",

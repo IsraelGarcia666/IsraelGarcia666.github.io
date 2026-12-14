@@ -1,19 +1,19 @@
-  function setLanguage(lang) {
+function setLanguage(lang) {
   // Update normal text
-  document.querySelectorAll("[data-i18n]").forEach(el => {
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
     el.textContent = translations[lang][el.dataset.i18n];
   });
 
-    // Update HTML-enabled translations (links, formatting)
-  document.querySelectorAll("[data-i18n-html]").forEach(el => {
+  // Update HTML-enabled translations (links, formatting)
+  document.querySelectorAll("[data-i18n-html]").forEach((el) => {
     el.innerHTML = translations[lang][el.dataset.i18nHtml];
   });
 
   // Update placeholders
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     el.setAttribute(
       "placeholder",
-      translations[lang][el.dataset.i18nPlaceholder]
+      translations[lang][el.dataset.i18nPlaceholder],
     );
   });
 
@@ -21,38 +21,41 @@
   window.currentLang = lang;
 }
 
-
-  setLanguage("en");
+setLanguage("en");
 
 // Contact form → show thank you + open email client
-document.getElementById("contactForm")?.addEventListener("submit", function (e) {
-  e.preventDefault();
+document
+  .getElementById("contactForm")
+  ?.addEventListener("submit", function (e) {
+    e.preventDefault();
 
-  const name = document.getElementById("contactName").value.trim();
-  const email = document.getElementById("contactEmail").value.trim();
-  const message = document.getElementById("contactMsg").value.trim();
+    const name = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("contactEmail").value.trim();
+    const message = document.getElementById("contactMsg").value.trim();
 
-  // 1) Show thank-you message
-  const thankYou = document.getElementById("thankYouMessage");
-  thankYou?.classList.remove("d-none");
+    // 1) Show thank-you message
+    const thankYou = document.getElementById("thankYouMessage");
+    thankYou?.classList.remove("d-none");
 
-  // Optional: hide the form after submit
-  // this.classList.add("d-none");
+    // Optional: hide the form after submit
+    // this.classList.add("d-none");
 
-  const subject = encodeURIComponent(`Portfolio contact from ${name || "visitor"}`);
-  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+    const subject = encodeURIComponent(
+      `Portfolio contact from ${name || "visitor"}`,
+    );
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+    );
 
-  // 2) Small delay so the message is visible before mail client opens
-  setTimeout(() => {
-    window.location.href =
-      `mailto:Israel.Garcia.Real@student.laurea.fi?subject=${subject}&body=${body}`;
-  }, 150);
-});
+    // 2) Small delay so the message is visible before mail client opens
+    setTimeout(() => {
+      window.location.href = `mailto:Israel.Garcia.Real@student.laurea.fi?subject=${subject}&body=${body}`;
+    }, 150);
+  });
 
+// Read more / Read less toggle
 
-  // Read more / Read less toggle
-
- document.addEventListener("click", (e) => {
+document.addEventListener("click", (e) => {
   const btn = e.target.closest(".read-more-btn");
   if (!btn) return;
 
@@ -71,9 +74,52 @@ document.getElementById("contactForm")?.addEventListener("submit", function (e) 
     : translations[lang][moreKey];
 });
 
-
 // Automatic footer year
-  const yearEl = document.getElementById("footerYear");
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
+const yearEl = document.getElementById("footerYear");
+if (yearEl) {
+  yearEl.textContent = new Date().getFullYear();
+}
+
+// =========================
+// COMPETENCY DETAILS MODAL
+// =========================
+
+const competencyModal = document.getElementById("competencyModal");
+
+competencyModal?.addEventListener("show.bs.modal", (event) => {
+  const button = event.relatedTarget;
+  const card = button?.closest(".competency-card");
+
+  if (!card) return;
+
+  // Retrieve the selected competency's identity color
+  const competencyColor = getComputedStyle(card)
+    .getPropertyValue("--competency-color")
+    .trim();
+
+  // Apply the same color to the modal
+  competencyModal.style.setProperty("--competency-color", competencyColor);
+
+  const title = card.querySelector(".course-title");
+  const description = card.querySelector(".competency-description");
+
+  const modalTitle = document.getElementById("competencyModalTitle");
+  const modalText = document.getElementById("competencyModalText");
+
+  // Preserve translation keys
+  modalTitle.dataset.i18n = title.dataset.i18n;
+  modalText.dataset.i18n = description.dataset.i18n;
+
+  // Display the content in the currently selected language
+  modalTitle.textContent = title.textContent;
+  modalText.textContent = description.textContent;
+});
+
+// Release focus before the competency modal closes
+competencyModal?.addEventListener("hide.bs.modal", () => {
+  const focusedElement = document.activeElement;
+
+  if (competencyModal.contains(focusedElement)) {
+    focusedElement.blur();
   }
+});
