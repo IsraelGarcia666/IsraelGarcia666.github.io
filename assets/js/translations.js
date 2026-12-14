@@ -54,16 +54,22 @@ const translations = {
     competencyMarketingText:
       "Developed foundational knowledge of SEO, digital advertising, inbound marketing, customer experience and competitor analysis through coursework and practical exercises.",
 
-    hobbiesTitle: "Hobbies",
-    hobbyMusicTitle: "Music",
-    hobbyMusicItem1:
-      "Classical guitar & classical music (Instituto Nacional de Bellas Artes, 1993–1997)",
-    hobbyMusicItem2:
-      "Metal guitarist (Midjungards 2023; Dead Loss 2013–2017; Sacrament 2014–2017; Ceaseless Torment 2012–2013)",
-    hobbyMusicItem3: "Music production (Cubase) and basic video editing (NCH)",
+    hobbiesTitle: "Hobbies & Interests",
+
+    hobbyMusicTitle: "Music & Creativity",
+
+    hobbyMusicItem1: "Classical Guitar & Music",
+    hobbyMusicDetail1: "Instituto Nacional de Bellas Artes, 1993–1997",
+
+    hobbyMusicItem2: "Heavy Metal Guitarist",
+
+    hobbyMusicItem3: "Music Production",
+    hobbyMusicDetail3: "Recording, composition and arrangement using Cubase.",
+
     hobbySportsTitle: "Sports & Outdoors",
     hobbySportsItem1: "Football",
     hobbySportsItem2: "Cycling",
+    hobbySportsItem3: "Hiking",
 
     skillsTitle: "Technical Skills & Tools",
     skillsHint: "Tap a category to explore skills and technologies.",
@@ -250,15 +256,22 @@ const translations = {
     competencyMarketingText:
       "Kehitin hakukoneoptimoinnin, digitaalisen mainonnan, inbound-markkinoinnin, asiakaskokemuksen ja kilpailija-analyysin perustaitoja opintojen ja käytännön harjoitusten kautta.",
 
-    hobbiesTitle: "Harrastukset",
-    hobbyMusicTitle: "Musiikki",
-    hobbyMusicItem1: "Klassinen kitara ja klassinen musiikki (INBA, 1993–1997)",
-    hobbyMusicItem2:
-      "Metallikitaristi (Midjungards 2023; Dead Loss 2013–2017; Sacrament 2014–2017; Ceaseless Torment 2012–2013)",
-    hobbyMusicItem3: "Musiikkituotanto (Cubase) ja perusvideonmuokkaus (NCH)",
-    hobbySportsTitle: "Urheilu & ulkoilu",
+    hobbiesTitle: "Harrastukset ja kiinnostuksen kohteet",
+
+    hobbyMusicTitle: "Musiikki ja luovuus",
+
+    hobbyMusicItem1: "Klassinen kitara ja musiikki",
+    hobbyMusicDetail1: "Instituto Nacional de Bellas Artes, 1993–1997",
+
+    hobbyMusicItem2: "Metallikitaristi",
+
+    hobbyMusicItem3: "Musiikkituotanto",
+    hobbyMusicDetail3: "Äänitys, säveltäminen ja sovittaminen Cubasella.",
+
+    hobbySportsTitle: "Urheilu ja ulkoilu",
     hobbySportsItem1: "Jalkapallo",
     hobbySportsItem2: "Pyöräily",
+    hobbySportsItem3: "Retkeily",
 
     skillsTitle: "Tekniset taidot ja työkalut",
     skillsHint: "Tutustu taitoihin ja teknologioihin valitsemalla kategoria.",
@@ -448,16 +461,23 @@ const translations = {
     competencyMarketingText:
       "Desarrollé conocimientos fundamentales de posicionamiento en buscadores (SEO), publicidad digital, inbound marketing, experiencia del cliente y análisis de la competencia mediante cursos y ejercicios prácticos.",
 
-    hobbiesTitle: "Hobbies",
-    hobbyMusicTitle: "Música",
-    hobbyMusicItem1: "Guitarra clásica y música clásica (INBA, 1993–1997)",
-    hobbyMusicItem2:
-      "Guitarrista de metal (Midjungards 2023; Dead Loss 2013–2017; Sacrament 2014–2017; Ceaseless Torment 2012–2013)",
-    hobbyMusicItem3:
-      "Producción musical (Cubase) y edición básica de video (NCH)",
-    hobbySportsTitle: "Deportes y aire libre",
+    hobbiesTitle: "Pasatiempos e intereses",
+
+    hobbyMusicTitle: "Música y creatividad",
+
+    hobbyMusicItem1: "Guitarra clásica y música clásica",
+    hobbyMusicDetail1: "Instituto Nacional de Bellas Artes, 1993–1997",
+
+    hobbyMusicItem2: "Guitarrista de heavy metal",
+
+    hobbyMusicItem3: "Producción musical",
+    hobbyMusicDetail3:
+      "Grabación, composición y arreglos musicales con Cubase.",
+
+    hobbySportsTitle: "Deportes y actividades al aire libre",
     hobbySportsItem1: "Fútbol",
     hobbySportsItem2: "Ciclismo",
+    hobbySportsItem3: "Senderismo",
 
     skillsTitle: "Capacidades técnicas y profesionales",
     skillsHint:
