@@ -581,3 +581,41 @@ img {
 .footer-social:hover .bi-youtube {
   color: #ff0000;
 }
+
+/* =========================
+   ACADEMIC PROGRESS
+   ========================= */
+
+.laurea-logo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
+
+.academic-progress {
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.academic-progress-bar {
+  width: 45.2%;
+  background-color: #05b30b;
+}
+
+.academic-stat {
+  padding: 1.2rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: rgba(15, 17, 21, 0.4);
+  height: 100%;
+}
+
+.section-card .academic-value {
+  color: #32c832;
+  font-weight: 700;
+}
+
+.section-card .academic-stat p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
