@@ -17,7 +17,7 @@ body {
   color: var(--text-color);
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-    url("../images/backgrounds/Cyber-Metal Code Sanctuary.png");
+    url("../images/backgrounds/Cyber-Metal Code Sanctuary.webp");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
