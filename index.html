@@ -1265,103 +1265,264 @@
 </div>
 
 <!-- =========================
-     PROJECTS
+     PROJECT GATEWAYS
 ========================== -->
+
 <section id="projects" class="container my-5">
 
   <div class="section-title-box text-center mb-4">
     <h2 data-i18n="projectsTitle">Projects</h2>
   </div>
 
-  <div class="row g-4">
+  <div class="project-grid">
 
-    <!-- EV Charging Optimizer -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <div class="project-card h-100 d-flex flex-column">
+    <!-- VoltReal -->
+    <button type="button"
+            class="project-card project-volt project-vertical"
+            data-project="volt">
 
-        <h5 class="project-title" data-i18n="projectEvTitle">
-          EV Charging Optimizer
-        </h5>
+      <i class="bi bi-arrow-up-right project-arrow"></i>
+      <i class="bi bi-lightning-charge project-icon"></i>
 
-        <p data-i18n="projectEvText">
-          Python-based EV charging optimization project.
-        </p>
+      <span class="project-label">
+        <span class="project-title">VoltReal</span>
+        <span class="project-subtitle" data-i18n="projectVoltSubtitle">EV Charging Intelligence</span>
+      </span>
 
-        <p class="project-tech">
-          Python • Streamlit • Excel
-        </p>
+    </button>
 
-        <div class="mt-auto pt-3">
-  <a href="https://github.com/IsraelGarcia666/EV-Charging-Optimizer"
-     target="_blank"
-     rel="noopener noreferrer"
-     class="btn btn-outline-success btn-sm"
-     data-i18n="projectGithubBtn">
-    View on GitHub
-  </a>
-</div>
+    <!-- AtmosReal -->
+    <button type="button"
+            class="project-card project-atmos project-horizontal"
+            data-project="atmos">
 
-      </div>
-    </div>
+      <i class="bi bi-arrow-up-right project-arrow"></i>
+      <i class="bi bi-globe2 project-icon"></i>
 
+      <span class="project-label">
+        <span class="project-title">AtmosReal</span>
+        <span class="project-subtitle" data-i18n="projectAtmosSubtitle">Interactive Weather Globe</span>
+      </span>
 
-    <!-- Database Project -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <div class="project-card h-100 d-flex flex-column">
+    </button>
 
-        <h5 class="project-title" data-i18n="projectDbTitle">
-          Music Gigs Database
-        </h5>
+    <!-- Metal Library -->
+    <button type="button"
+            class="project-card project-metal project-vertical"
+            data-project="metal">
 
-        <p data-i18n="projectDbText">
-          Relational database design and SQL project.
-        </p>
+      <i class="bi bi-fire project-icon"></i>
 
-        <p class="project-tech">
-          SQL • MySQL • HeidiSQL
-        </p>
+      <span class="project-label">
+        <span class="project-title">Metal Library</span>
+        <span class="project-subtitle">Infierno 666</span>
+      </span>
 
-        <div class="mt-auto pt-3">
-  <span class="project-status" data-i18n="projectAcademicStatus">
-    Collaborative academic project
-  </span>
-</div>
+    </button>
 
-      </div>
-    </div>
+    <!-- KotiWatt -->
+    <button type="button"
+            class="project-card project-koti project-vertical"
+            data-project="koti">
 
+      <i class="bi bi-arrow-up-right project-arrow"></i>
+      <i class="bi bi-house-door project-icon"></i>
 
-    <!-- Web Development -->
-    <div class="col-12 col-md-6 col-lg-4">
-      <div class="project-card h-100 d-flex flex-column">
+      <span class="project-label">
+        <span class="project-title">KotiWatt</span>
+        <span class="project-subtitle" data-i18n="projectKotiSubtitle">Household Energy Planning</span>
+      </span>
 
-        <h5 class="project-title" data-i18n="projectWebTitle">
-          Web Development Projects
-        </h5>
+    </button>
 
-        <p data-i18n="projectWebText">
-          Responsive and multilingual web development projects.
-        </p>
+    <!-- Personal Portfolio -->
+    <button type="button"
+            class="project-card project-portfolio project-horizontal"
+            data-project="portfolio">
 
-        <p class="project-tech">
-          HTML • CSS • Bootstrap • JavaScript • GitHub
-        </p>
+      <i class="bi bi-code-slash project-icon"></i>
 
-        <div class="mt-auto pt-3">
-  <a href="https://github.com/IsraelGarcia666/guillermo-jacome_website"
-     target="_blank"
-     rel="noopener noreferrer"
-     class="btn btn-outline-success btn-sm"
-     data-i18n="projectGithubBtn">
-    View on GitHub
-  </a>
-</div>
+      <span class="project-label">
+        <span class="project-title" data-i18n="projectPortfolioTitle">Personal Portfolio</span>
+      </span>
 
-      </div>
-    </div>
+    </button>
+
+    <!-- Guillermo Jácome -->
+    <button type="button"
+            class="project-card project-jacome project-vertical"
+            data-project="jacome">
+
+      <i class="bi bi-music-note-beamed project-icon"></i>
+
+      <span class="project-label">
+        <span class="project-title">Guillermo Jácome</span>
+      </span>
+
+    </button>
+
+    <!-- WhizzYou -->
+    <button type="button"
+            class="project-card project-whizz project-horizontal"
+            data-project="whizz">
+
+      <i class="bi bi-database project-icon"></i>
+
+      <span class="project-label">
+        <span class="project-title">WhizzYou</span>
+        <span class="project-subtitle" data-i18n="projectWhizzSubtitle">Database Design</span>
+      </span>
+
+    </button>
+
+    <!-- TurnBonusRaptor -->
+    <button type="button"
+            class="project-card project-turn project-horizontal"
+            data-project="turn">
+
+      <i class="bi bi-arrow-up-right project-arrow"></i>
+      <span class="project-icon project-raptor">🦖</span>
+
+      <span class="project-label">
+        <span class="project-title">TurnBonusRaptor</span>
+      </span>
+
+    </button>
 
   </div>
 </section>
+
+<!-- =========================
+     PROJECT DETAILS MODAL
+========================== -->
+
+<div class="modal fade"
+     id="projectModal"
+     tabindex="-1"
+     aria-labelledby="projectModalTitle"
+     aria-describedby="projectModalDescription"
+     aria-hidden="true">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+
+    <div class="modal-content">
+
+      <!-- Project header -->
+
+      <div class="modal-header">
+
+        <div>
+          <h2 class="modal-title" id="projectModalTitle"></h2>
+
+          <p id="projectModalStatus"
+             class="project-modal-status mb-0"></p>
+        </div>
+
+      </div>
+
+      <!-- Project content -->
+
+      <div class="modal-body">
+
+        <p id="projectModalDescription"></p>
+
+        <!-- Screenshot gallery -->
+
+        <figure id="projectGallery"
+                class="project-gallery">
+
+          <a id="projectGalleryLink"
+             class="project-gallery-link"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <img id="projectGalleryImage"
+                 class="project-gallery-image"
+                 alt="">
+
+          </a>
+
+          <div class="project-gallery-controls">
+
+            <button type="button"
+                    id="projectGalleryPrev"
+                    class="project-gallery-control">
+
+              <i class="bi bi-chevron-left"
+                 aria-hidden="true"></i>
+
+              <span class="visually-hidden">
+                Previous screenshot
+              </span>
+
+            </button>
+
+            <span id="projectGalleryCounter"
+                  aria-live="polite"></span>
+
+            <button type="button"
+                    id="projectGalleryNext"
+                    class="project-gallery-control">
+
+              <i class="bi bi-chevron-right"
+                 aria-hidden="true"></i>
+
+              <span class="visually-hidden">
+                Next screenshot
+              </span>
+
+            </button>
+
+          </div>
+
+          <figcaption id="projectGalleryCaption"></figcaption>
+
+        </figure>
+
+        <!-- Project development -->
+
+        <h3 class="project-modal-heading"
+            id="projectDevelopmentHeading">
+          Development
+        </h3>
+
+        <p id="projectModalDevelopment"></p>
+
+        <!-- Technologies -->
+
+        <h3 class="project-modal-heading"
+            id="projectTechnologiesHeading">
+          Technologies & Tools
+        </h3>
+
+        <div id="projectModalTechnologies"
+             class="skill-technologies"></div>
+
+        <!-- Project links -->
+
+        <div id="projectModalLinks"
+             class="d-flex flex-wrap gap-2 mt-4"></div>
+
+      </div>
+
+      <!-- Footer -->
+
+      <div class="modal-footer">
+
+        <button type="button"
+                id="projectModalClose"
+                class="btn project-modal-close"
+                data-bs-dismiss="modal">
+          Back to projects
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
 
 <!-- TESTIMONIALS SECTION -->
 <div class="row mb-5" id="testimonials">

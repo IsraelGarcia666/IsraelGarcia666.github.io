@@ -431,43 +431,541 @@ body {
    PROJECT CARDS
 ========================= */
 
-/* Projects main title box */
+/* =========================
+   PROJECT GATEWAYS
+========================= */
+
 #projects .section-title-box {
   padding-left: 3rem;
   padding-right: 3rem;
 }
 
-.project-card {
-  background: rgba(14, 14, 14, 0.85);
-  border: 1px solid rgba(0, 255, 100, 0.25);
-  border-radius: 12px;
-  padding: 1.5rem;
+/* Grid foundation */
 
-  transition:
-    transform 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
 }
 
-.project-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(0, 255, 100, 0.65);
-  box-shadow: 0 0 15px rgba(0, 255, 100, 0.15);
-  background: rgba(14, 14, 14, 0.95);
+/* Individual project identities */
+
+.project-volt {
+  --project-color: #f3ab24;
+}
+
+.project-atmos {
+  --project-color: #4dabf7;
+}
+
+.project-metal {
+  --project-color: #ef5350;
+}
+
+.project-koti {
+  --project-color: #66bb6a;
+}
+
+.project-portfolio {
+  --project-color: #a8b8cc;
+}
+
+.project-jacome {
+  --project-color: #7778ff;
+}
+
+.project-whizz {
+  --project-color: #26c6da;
+}
+
+.project-turn {
+  --project-color: #ff8c42;
+}
+
+/* Gateway appearance */
+
+.project-card {
+  --project-opacity: 0.85;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  min-width: 0;
+  padding: 1rem;
+
+  background-color: rgba(14, 14, 14, var(--project-opacity));
+
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--project-color) 4%, transparent),
+    color-mix(in srgb, var(--project-color) 4%, transparent)
+  );
+
+  border: 1px solid color-mix(in srgb, var(--project-color) 50%, transparent);
+
+  border-top: 3px solid var(--project-color);
+  border-radius: 9px;
+
+  color: var(--project-color);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Gateway interaction */
+
+.project-card:hover,
+.project-card:focus-visible {
+  --project-opacity: 0.95;
+
+  transform: translateY(-4px);
+
+  border-color: var(--project-color);
+
+  box-shadow: 0 0 18px color-mix(in srgb, var(--project-color) 25%, transparent);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--project-color);
+  outline-offset: 4px;
+}
+
+/* Internal card compositions */
+
+.project-vertical {
+  flex-direction: column;
+  text-align: center;
+}
+
+.project-horizontal {
+  flex-direction: row;
+  text-align: left;
+}
+
+/* Project names and subtitles */
+
+.project-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
 }
 
 .project-title {
-  color: #00c800;
-  margin-bottom: 1rem;
+  color: var(--project-color);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
 }
 
-.project-tech {
-  margin-top: 1.25rem;
-  margin-bottom: 0;
-
+.project-subtitle {
+  color: #c5c9cc;
   font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Gateway icons */
+
+.project-icon {
+  flex-shrink: 0;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--project-color);
+}
+
+.project-arrow {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+
+  font-size: 1rem;
+  color: var(--project-color);
+}
+
+/* Featured project icons */
+
+.project-volt .project-icon,
+.project-koti .project-icon {
+  display: grid;
+  place-items: center;
+
+  width: 100px;
+  height: 100px;
+
+  font-size: 3.8rem;
+
+  border: 1px solid color-mix(in srgb, var(--project-color) 40%, transparent);
+
+  border-radius: 50%;
+
+  outline: 1px dashed color-mix(in srgb, var(--project-color) 20%, transparent);
+
+  outline-offset: 9px;
+
+  margin: 0.5rem;
+}
+
+.project-volt .project-title,
+.project-koti .project-title,
+.project-atmos .project-title,
+.project-whizz .project-title {
+  font-size: 1.8rem;
+}
+
+.project-metal .project-icon {
+  font-size: 2.4rem;
+}
+
+.project-metal .project-title {
+  font-size: 1.15rem;
+}
+
+.project-raptor {
+  font-size: 2rem;
+}
+
+/* =========================
+   DESKTOP ARCHITECTURAL GRID
+========================= */
+
+@media (min-width: 992px) {
+  .project-grid {
+    grid-template-columns:
+      minmax(0, 40fr)
+      minmax(0, 23fr)
+      minmax(0, 32fr);
+
+    grid-template-rows: repeat(40, clamp(13px, 1.4vw, 16px));
+
+    column-gap: 1rem;
+    row-gap: 0;
+  }
+
+  /* Large upper-left card */
+
+  .project-volt {
+    grid-column: 1;
+    grid-row: 1 / 19;
+  }
+
+  /* Wide card, deliberately lowered */
+
+  .project-atmos {
+    grid-column: 2 / 4;
+    grid-row: 3 / 13;
+  }
+
+  /* Compact central card */
+
+  .project-metal {
+    grid-column: 2;
+    grid-row: 14 / 22;
+    gap: 0.4rem;
+    padding: 0.5rem;
+  }
+
+  /* Second large card */
+
+  .project-koti {
+    grid-column: 3;
+    grid-row: 14 / 32;
+  }
+
+  /* Indented horizontal card */
+
+  .project-portfolio {
+    grid-column: 1;
+    grid-row: 20 / 29;
+
+    margin-left: 28px;
+  }
+
+  /* Narrow vertical card */
+
+  .project-jacome {
+    grid-column: 2;
+    grid-row: 23 / 35;
+  }
+
+  /* Substantial lower-left card */
+
+  .project-whizz {
+    grid-column: 1;
+    grid-row: 30 / 41;
+  }
+
+  /* Elongated bottom card */
+
+  .project-turn {
+    grid-column: 2 / 4;
+    grid-row: 36 / 41;
+
+    margin-right: 25px;
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* =========================
+   TABLET ARCHITECTURAL GRID
+========================= */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .project-grid {
+    grid-auto-rows: minmax(125px, auto);
+  }
+
+  .project-volt {
+    grid-area: 1 / 1 / 3 / 2;
+  }
+
+  .project-atmos {
+    grid-area: 1 / 2 / 2 / 3;
+  }
+
+  .project-metal {
+    grid-area: 2 / 2 / 3 / 3;
+  }
+
+  .project-koti {
+    grid-area: 3 / 2 / 5 / 3;
+  }
+
+  .project-portfolio {
+    grid-area: 3 / 1 / 4 / 2;
+  }
+
+  .project-jacome {
+    grid-area: 4 / 1 / 5 / 2;
+  }
+
+  .project-whizz {
+    grid-area: 5 / 1 / 6 / 2;
+  }
+
+  .project-turn {
+    grid-area: 5 / 2 / 6 / 3;
+  }
+}
+
+/* =========================
+   MOBILE ARCHITECTURAL GRID
+========================= */
+
+@media (max-width: 767.98px) {
+  .project-grid {
+    gap: 0.75rem;
+    grid-auto-rows: minmax(110px, auto);
+  }
+
+  .project-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.6rem;
+    padding: 0.9rem 0.5rem;
+  }
+
+  /* Larger gateways at different positions */
+
+  .project-volt,
+  .project-koti {
+    grid-column: 1 / -1;
+
+    flex-direction: row;
+    text-align: left;
+    gap: 1.25rem;
+
+    min-height: 135px;
+  }
+
+  .project-volt .project-icon,
+  .project-koti .project-icon {
+    width: 64px;
+    height: 64px;
+    font-size: 2.3rem;
+    outline-offset: 5px;
+  }
+
+  .project-icon {
+    font-size: 2rem;
+  }
+
+  .project-card .project-title {
+    font-size: 1rem;
+  }
+
+  .project-volt .project-title,
+  .project-koti .project-title {
+    font-size: 1.4rem;
+  }
+
+  .project-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .project-arrow {
+    top: 8px;
+    right: 10px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Reduced-motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card {
+    transition: none;
+  }
+
+  .project-card:hover,
+  .project-card:focus-visible {
+    transform: none;
+  }
+}
+
+/* =========================
+   PROJECT DETAILS MODAL
+========================= */
+
+#projectModal {
+  --project-color: #f3ab24;
+}
+
+#projectModal .modal-content {
+  background-color: var(--bg-color);
+  color: #dddddd;
+
+  border: 1px solid var(--project-color);
+  border-radius: 12px;
+}
+
+#projectModal .modal-title {
+  color: var(--project-color);
+  font-weight: 700;
+}
+
+#projectModal .modal-header,
+#projectModal .modal-footer {
+  border-color: var(--border-color);
+}
+
+#projectModal .modal-body {
+  line-height: 1.65;
+}
+
+.project-modal-status {
+  color: var(--project-color);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.project-modal-heading {
+  color: var(--project-color);
+  font-size: 1.1rem;
   font-weight: 600;
-  color: #ffae00;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Project screenshot gallery */
+
+.project-gallery {
+  margin: 1.5rem 0;
+}
+
+.project-gallery-link {
+  display: block;
+
+  background-color: #0b0d10;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.project-gallery-image {
+  display: block;
+
+  width: 100%;
+  max-height: 440px;
+
+  object-fit: contain;
+}
+
+.project-gallery-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+
+  margin-top: 0.75rem;
+}
+
+.project-gallery-control {
+  background: transparent;
+  color: var(--project-color);
+
+  border: 1px solid var(--project-color);
+  border-radius: 6px;
+
+  padding: 0.3rem 0.75rem;
+}
+
+.project-gallery-control:hover,
+.project-gallery-control:focus-visible {
+  background-color: color-mix(in srgb, var(--project-color) 12%, transparent);
+}
+
+#projectGalleryCounter {
+  color: #dddddd;
+  font-size: 0.85rem;
+}
+
+#projectGalleryCaption {
+  color: #c5c9cc;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+/* Project buttons */
+
+.project-modal-action,
+.project-modal-close {
+  color: var(--project-color);
+  border: 1px solid var(--project-color);
+}
+
+.project-modal-action:hover,
+.project-modal-close:hover,
+.project-modal-action:focus-visible,
+.project-modal-close:focus-visible {
+  color: var(--project-color);
+
+  background-color: color-mix(in srgb, var(--project-color) 12%, transparent);
+
+  border-color: var(--project-color);
+}
+
+/* Mobile gallery */
+
+@media (max-width: 575px) {
+  .project-gallery-image {
+    max-height: 280px;
+  }
+
+  #projectModal .modal-title {
+    font-size: 1.4rem;
+  }
 }
 
 /* Testimonial avatars */

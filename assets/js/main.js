@@ -174,3 +174,295 @@ skillsModal?.addEventListener("hide.bs.modal", () => {
     focusedElement.blur();
   }
 });
+
+// =========================
+// PROJECT DATA
+// =========================
+
+const projectDetails = {
+  volt: {
+    title: "VoltReal",
+
+    statusKey: "projectStatusTesting",
+    descriptionKey: "projectVoltDescription",
+    developmentKey: "projectVoltDevelopment",
+
+    images: [
+      {
+        file: "VoltReal_img.webp",
+        captionKey: "projectVoltImage1",
+      },
+      {
+        file: "VoltReal_img2.webp",
+        captionKey: "projectVoltImage2",
+      },
+    ],
+
+    technologies: [
+      { name: "Python", file: "python-logo.png" },
+      { name: "Streamlit", file: "Streamlit_logo.png" },
+      { name: "Lovable", file: "lovable-logo-icon.svg" },
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "TypeScript", file: "TypeScript_logo.jpg" },
+      { name: "React", file: "React_logo.png" },
+      { name: "Tailwind CSS", file: "Tailwind_logo.png" },
+      { name: "Vite", file: "Vite_logo.png" },
+      { name: "npm", file: "npm_logo.png" },
+      { name: "Git", file: "Git_logo.png" },
+      { name: "Cloudflare", file: "Cloudfare_logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://crimson-term-01c7.israelelhuecapantic.workers.dev/",
+        labelKey: "projectVoltLiveBtn",
+      },
+      {
+        url: "https://github.com/IsraelGarcia666/chargeflow-dashboard",
+        labelKey: "projectGithubBtn",
+      },
+    ],
+  },
+};
+
+// =========================
+// PROJECT DETAILS MODAL
+// =========================
+
+const projectModal = document.getElementById("projectModal");
+
+if (projectModal) {
+  let activeProject = null;
+  let activeProjectButton = null;
+  let currentProjectImage = 0;
+
+  const modalTitle = document.getElementById("projectModalTitle");
+  const modalStatus = document.getElementById("projectModalStatus");
+  const modalDescription = document.getElementById("projectModalDescription");
+  const modalDevelopment = document.getElementById("projectModalDevelopment");
+  const modalTechnologies = document.getElementById("projectModalTechnologies");
+  const modalLinks = document.getElementById("projectModalLinks");
+
+  const gallery = document.getElementById("projectGallery");
+  const galleryImage = document.getElementById("projectGalleryImage");
+  const galleryLink = document.getElementById("projectGalleryLink");
+  const galleryCaption = document.getElementById("projectGalleryCaption");
+  const galleryCounter = document.getElementById("projectGalleryCounter");
+  const galleryPrev = document.getElementById("projectGalleryPrev");
+  const galleryNext = document.getElementById("projectGalleryNext");
+
+  // Retrieve translations in the active language
+
+  function getProjectText(key) {
+    const lang = window.currentLang || "en";
+
+    return translations[lang]?.[key] ?? translations.en[key] ?? "";
+  }
+
+  // Preserve multilingual functionality
+
+  function setProjectText(element, key) {
+    element.dataset.i18n = key;
+    element.textContent = getProjectText(key);
+  }
+
+  // Shared modal interface translations
+
+  setProjectText(
+    document.getElementById("projectDevelopmentHeading"),
+    "projectDevelopmentHeading",
+  );
+
+  setProjectText(
+    document.getElementById("projectTechnologiesHeading"),
+    "projectTechnologiesHeading",
+  );
+
+  setProjectText(
+    document.getElementById("projectModalClose"),
+    "projectModalClose",
+  );
+
+  setProjectText(
+    galleryPrev.querySelector(".visually-hidden"),
+    "projectGalleryPrevious",
+  );
+
+  setProjectText(
+    galleryNext.querySelector(".visually-hidden"),
+    "projectGalleryNext",
+  );
+
+  // =========================
+  // SCREENSHOT GALLERY
+  // =========================
+
+  function renderProjectGallery() {
+    const images = activeProject?.images || [];
+
+    gallery.hidden = images.length === 0;
+
+    if (!images.length) {
+      galleryImage.removeAttribute("src");
+      galleryLink.removeAttribute("href");
+      return;
+    }
+
+    const screenshot = images[currentProjectImage];
+
+    const imagePath = `assets/images/projects/${screenshot.file}`;
+
+    galleryImage.src = imagePath;
+    galleryImage.alt = getProjectText(screenshot.captionKey);
+
+    galleryLink.href = imagePath;
+
+    galleryLink.setAttribute(
+      "aria-label",
+      getProjectText("projectGalleryOpen"),
+    );
+
+    setProjectText(galleryCaption, screenshot.captionKey);
+
+    galleryCounter.textContent = `${currentProjectImage + 1} / ${images.length}`;
+
+    galleryPrev.hidden = images.length < 2;
+    galleryNext.hidden = images.length < 2;
+  }
+
+  function changeProjectImage(direction) {
+    const total = activeProject?.images?.length || 0;
+
+    if (!total) return;
+
+    currentProjectImage = (currentProjectImage + direction + total) % total;
+
+    renderProjectGallery();
+  }
+
+  galleryPrev.addEventListener("click", () => {
+    changeProjectImage(-1);
+  });
+
+  galleryNext.addEventListener("click", () => {
+    changeProjectImage(1);
+  });
+
+  // =========================
+  // TECHNOLOGY LOGOS
+  // =========================
+
+  function renderProjectTechnologies(technologies) {
+    modalTechnologies.replaceChildren();
+
+    technologies.forEach((technology) => {
+      const figure = document.createElement("figure");
+      figure.className = "skill-technology";
+
+      const image = document.createElement("img");
+
+      image.src = `assets/images/logos/${technology.file}`;
+      image.alt = "";
+      image.className = "skill-logo";
+      image.loading = "lazy";
+      image.decoding = "async";
+
+      const caption = document.createElement("figcaption");
+      caption.textContent = technology.name;
+
+      figure.append(image, caption);
+
+      modalTechnologies.appendChild(figure);
+    });
+  }
+
+  // =========================
+  // PROJECT LINKS
+  // =========================
+
+  function renderProjectLinks(links) {
+    modalLinks.replaceChildren();
+
+    links.forEach((link) => {
+      const anchor = document.createElement("a");
+
+      anchor.href = link.url;
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      anchor.className = "btn btn-sm project-modal-action";
+
+      setProjectText(anchor, link.labelKey);
+
+      modalLinks.appendChild(anchor);
+    });
+  }
+
+  // =========================
+  // OPEN PROJECT GATEWAY
+  // =========================
+
+  document
+    .querySelectorAll("#projects .project-card[data-project]")
+    .forEach((button) => {
+      button.addEventListener("click", () => {
+        const project = projectDetails[button.dataset.project];
+
+        if (!project) return;
+
+        activeProject = project;
+        activeProjectButton = button;
+        currentProjectImage = 0;
+
+        // Apply the gateway's identity color
+
+        const projectColor = getComputedStyle(button)
+          .getPropertyValue("--project-color")
+          .trim();
+
+        projectModal.style.setProperty("--project-color", projectColor);
+
+        // Load the selected project's content
+
+        if (project.titleKey) {
+          setProjectText(modalTitle, project.titleKey);
+        } else {
+          delete modalTitle.dataset.i18n;
+          modalTitle.textContent = project.title;
+        }
+
+        setProjectText(modalStatus, project.statusKey);
+        setProjectText(modalDescription, project.descriptionKey);
+        setProjectText(modalDevelopment, project.developmentKey);
+
+        renderProjectGallery();
+        renderProjectTechnologies(project.technologies || []);
+        renderProjectLinks(project.links || []);
+
+        // Open the reusable Bootstrap modal
+
+        bootstrap.Modal.getOrCreateInstance(projectModal).show(button);
+      });
+    });
+
+  // Release focus before closing
+
+  projectModal.addEventListener("hide.bs.modal", () => {
+    const focusedElement = document.activeElement;
+
+    if (projectModal.contains(focusedElement)) {
+      focusedElement.blur();
+    }
+  });
+
+  // Return keyboard focus to the selected gateway
+
+  projectModal.addEventListener("hidden.bs.modal", () => {
+    galleryImage.removeAttribute("src");
+    galleryLink.removeAttribute("href");
+
+    activeProjectButton?.focus();
+
+    activeProject = null;
+    activeProjectButton = null;
+  });
+}

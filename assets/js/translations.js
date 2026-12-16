@@ -117,6 +117,32 @@ const translations = {
 
     projectsTitle: "Projects",
 
+    projectVoltSubtitle: "EV Charging Intelligence",
+    projectAtmosSubtitle: "Interactive Weather Globe",
+    projectKotiSubtitle: "Household Energy Planning",
+    projectPortfolioTitle: "Personal Portfolio",
+    projectWhizzSubtitle: "Database Design",
+
+    projectDevelopmentHeading: "Development",
+    projectTechnologiesHeading: "Technologies & Tools",
+    projectModalClose: "Back to projects",
+    projectGalleryPrevious: "Previous screenshot",
+    projectGalleryNext: "Next screenshot",
+    projectGalleryOpen: "Open full-size screenshot",
+
+    projectStatusTesting: "Live testing · Ongoing development",
+
+    projectVoltDescription:
+      "A web application designed to help drivers identify more economical charging times using electricity prices, tariff components, charging-cost comparisons and solar production.",
+
+    projectVoltDevelopment:
+      "The project evolved from an Excel model and a Python/Streamlit prototype into an AI-assisted web application using Lovable. I continued its development and testing using a modern JavaScript-based workflow with Vite, npm, Git and Cloudflare. The current implementation uses React and TypeScript, technologies I have explored through AI-assisted development but have not yet formally studied.",
+
+    projectVoltImage1: "VoltReal — Application dashboard",
+    projectVoltImage2: "VoltReal — Additional application view",
+
+    projectVoltLiveBtn: "Live application — VoltReal",
+
     projectEvTitle: "EV Charging Optimizer",
     projectEvText:
       "Developed a practical tool to support EV charging decisions using electricity spot prices, distribution costs, solar production, and charging demand. The project evolved from an Excel model into a Python and Streamlit application.",
@@ -319,6 +345,32 @@ const translations = {
 
     projectsTitle: "Projektit",
 
+    projectVoltSubtitle: "Sähköauton älykäs lataus",
+    projectAtmosSubtitle: "Interaktiivinen 3D-sääkartta",
+    projectKotiSubtitle: "Kodin energiankäytön suunnittelu",
+    projectPortfolioTitle: "Oma portfolio",
+    projectWhizzSubtitle: "Tietokantojen suunnittelu",
+
+    projectDevelopmentHeading: "Kehitys",
+    projectTechnologiesHeading: "Teknologiat ja työkalut",
+    projectModalClose: "Takaisin projekteihin",
+    projectGalleryPrevious: "Edellinen kuvakaappaus",
+    projectGalleryNext: "Seuraava kuvakaappaus",
+    projectGalleryOpen: "Avaa kuvakaappaus täysikokoisena",
+
+    projectStatusTesting: "Testaus käytännössä · Jatkuva kehitys",
+
+    projectVoltDescription:
+      "Verkkosovellus, joka auttaa sähköautoilijoita tunnistamaan edullisempia latausajankohtia sähkön hintojen, tariffikomponenttien, latauskustannusten vertailun ja aurinkosähkön tuotannon perusteella.",
+
+    projectVoltDevelopment:
+      "Projekti kehittyi Excel-mallista ja Pythonilla sekä Streamlitilla toteutetusta prototyypistä Lovablen avulla kehitetyksi tekoälyavusteiseksi verkkosovellukseksi. Olen jatkanut sovelluksen kehittämistä ja testaamista hyödyntäen modernia JavaScript-pohjaista kehitystyönkulkua sekä Viteä, npm:ää, Gitiä ja Cloudflarea. Nykyinen toteutus käyttää Reactia ja TypeScriptiä, joihin olen tutustunut tekoälyavusteisen kehityksen kautta, mutta joita en ole vielä opiskellut varsinaisissa opinnoissani.",
+
+    projectVoltImage1: "VoltReal — Sovelluksen hallintanäkymä",
+    projectVoltImage2: "VoltReal — Sovelluksen toinen näkymä",
+
+    projectVoltLiveBtn: "Live-sovellus — VoltReal",
+
     projectEvTitle: "EV Charging Optimizer",
     projectEvText:
       "Kehitin käytännön työkalun sähköauton latauspäätösten tueksi hyödyntäen sähkön spot-hintoja, siirtokustannuksia, aurinkosähkön tuotantoa ja lataustarvetta. Projekti kehittyi Excel-mallista Pythonilla ja Streamlitilla toteutetuksi sovellukseksi.",
@@ -435,31 +487,31 @@ const translations = {
 
     competencyProgrammingTitle: "Programación y desarrollo web",
     competencyProgrammingText:
-      "Desarrollé conocimientos fundamentales de Python y JavaScript mediante proyectos prácticos, incluyendo aplicaciones web responsivas, manipulación del DOM, integración de API REST y bibliotecas externas de JavaScript.",
+      "He desarrollado conocimientos fundamentales de Python y JavaScript mediante proyectos prácticos, incluyendo aplicaciones web responsivas, manipulación del DOM, integración de API REST y bibliotecas externas de JavaScript.",
 
     competencyDatabaseTitle: "Bases de datos y sistemas de información",
     competencyDatabaseText:
-      "Apliqué el diseño de bases de datos relacionales y los fundamentos de SQL, incluyendo consultas, uniones, vistas y restricciones, en proyectos prácticos de desarrollo de bases de datos.",
+      "He aplicado el diseño de bases de datos relacionales y los fundamentos de SQL, incluyendo consultas, uniones, vistas y restricciones, en proyectos prácticos de desarrollo de bases de datos.",
 
     competencyNetworkTitle: "Redes e infraestructura de TI",
     competencyNetworkText:
-      "Desarrollé conocimientos fundamentales de TCP/IP, DNS, DHCP y NAT mediante la configuración de redes, la resolución de problemas y el análisis del tráfico utilizando Cisco Packet Tracer y Wireshark.",
+      "He desarrollado conocimientos fundamentales de TCP/IP, DNS, DHCP y NAT mediante la configuración de redes, la resolución de problemas y el análisis del tráfico utilizando Cisco Packet Tracer y Wireshark.",
 
     competencyLinuxTitle: "Linux y computación en la nube",
     competencyLinuxText:
-      "Adquirí experiencia práctica con Fedora Linux, Bash y los fundamentos de administración de sistemas, complementada con ejercicios de servicios en la nube de AWS utilizando EC2, VPC y grupos de seguridad.",
+      "He adquirido experiencia práctica con Fedora Linux, Bash y los fundamentos de administración de sistemas, complementada con ejercicios de servicios en la nube de AWS utilizando EC2, VPC y grupos de seguridad.",
 
     competencySecurityTitle: "Ciberseguridad",
     competencySecurityText:
-      "Desarrollé conocimientos fundamentales de seguridad informática mediante desafíos CTF, evaluación de vulnerabilidades, análisis de tráfico de red y ejercicios introductorios de informática forense.",
+      "He desarrollado conocimientos fundamentales de seguridad informática mediante desafíos CTF, evaluación de vulnerabilidades, análisis de tráfico de red y ejercicios introductorios de informática forense.",
 
     competencyDesignTitle: "Diseño de software y servicios",
     competencyDesignText:
-      "Apliqué fundamentos de metodologías ágiles, ingeniería de requisitos, visión del producto, historias de usuario, gestión del backlog, diseño de API, prototipado y diseño centrado en el usuario en proyectos académicos colaborativos.",
+      "He aplicado fundamentos de metodologías ágiles, ingeniería de requisitos, visión del producto, historias de usuario, gestión del backlog, diseño de API, prototipado y diseño centrado en el usuario en proyectos académicos colaborativos.",
 
     competencyMarketingTitle: "Marketing digital",
     competencyMarketingText:
-      "Desarrollé conocimientos fundamentales de posicionamiento en buscadores (SEO), publicidad digital, inbound marketing, experiencia del cliente y análisis de la competencia mediante cursos y ejercicios prácticos.",
+      "He desarrollado conocimientos fundamentales de posicionamiento en buscadores (SEO), publicidad digital, inbound marketing, experiencia del cliente y análisis de la competencia mediante cursos y ejercicios prácticos.",
 
     hobbiesTitle: "Pasatiempos e intereses",
 
@@ -525,6 +577,32 @@ const translations = {
       "Experiencia con Cubase y Guitar Pro para producción musical, MIDI, notación y arreglos musicales, además de VideoPad y Clipchamp para edición básica de video.",
 
     projectsTitle: "Proyectos",
+
+    projectVoltSubtitle: "Carga inteligente de autos eléctricos",
+    projectAtmosSubtitle: "Mapa meteorológico 3D interactivo",
+    projectKotiSubtitle: "Planificación energética del hogar",
+    projectPortfolioTitle: "Portafolio personal",
+    projectWhizzSubtitle: "Diseño de bases de datos",
+
+    projectDevelopmentHeading: "Desarrollo",
+    projectTechnologiesHeading: "Tecnologías y herramientas",
+    projectModalClose: "Volver a los proyectos",
+    projectGalleryPrevious: "Captura anterior",
+    projectGalleryNext: "Captura siguiente",
+    projectGalleryOpen: "Abrir captura en tamaño completo",
+
+    projectStatusTesting: "Pruebas en condiciones reales · Desarrollo continuo",
+
+    projectVoltDescription:
+      "Aplicación web diseñada para ayudar a los conductores a identificar horarios de carga más económicos mediante el análisis de precios de electricidad, componentes tarifarios, comparaciones de costos de carga y producción de energía solar.",
+
+    projectVoltDevelopment:
+      "El proyecto evolucionó de un modelo en Excel y un prototipo en Python y Streamlit a una aplicación web desarrollada con asistencia de inteligencia artificial mediante Lovable. He continuado su desarrollo y las pruebas utilizando un entorno moderno basado en JavaScript, con Vite, npm, Git y Cloudflare. La implementación actual utiliza React y TypeScript, tecnologías que he explorado mediante el desarrollo asistido por IA, pero que aún no he estudiado formalmente.",
+
+    projectVoltImage1: "VoltReal — Panel de la aplicación",
+    projectVoltImage2: "VoltReal — Vista adicional de la aplicación",
+
+    projectVoltLiveBtn: "Aplicación en línea — VoltReal",
 
     projectEvTitle: "EV Charging Optimizer",
     projectEvText:
