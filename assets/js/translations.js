@@ -139,24 +139,118 @@ const translations = {
       "The project evolved from an Excel model and a Python/Streamlit prototype into an AI-assisted web application using Lovable. I continued its development and testing using a modern JavaScript-based workflow with Vite, npm, Git and Cloudflare. The current implementation uses React and TypeScript, technologies I have explored through AI-assisted development but have not yet formally studied.",
 
     projectVoltImage1: "VoltReal — Application dashboard",
-    projectVoltImage2: "VoltReal — Additional application view",
+    projectVoltImage2: "VoltReal — Charging cost comparison and energy flow",
 
     projectVoltLiveBtn: "Live application — VoltReal",
 
-    projectEvTitle: "EV Charging Optimizer",
-    projectEvText:
-      "Developed a practical tool to support EV charging decisions using electricity spot prices, distribution costs, solar production, and charging demand. The project evolved from an Excel model into a Python and Streamlit application.",
+    projectStatusAcademicTesting: "Individual academic project · Live testing",
 
-    projectDbTitle: "Music Gigs Database",
-    projectDbText:
-      "Co-developed a relational database for a music gigs and fan application as a class project. The project included related tables for artists, venues, gigs, songs, setlists, merchandise, and orders, with SQL queries for retrieving and analyzing data.",
+    projectAtmosDescription:
+      "An interactive 3D weather application combining geographical exploration with live weather data. Users can explore a digital globe, search for cities and visualize current weather conditions, five-day forecasts and meteorological data.",
 
-    projectWebTitle: "Web Development Projects",
-    projectWebText:
-      "Designed and developed responsive websites using HTML, CSS, Bootstrap, and JavaScript, including multilingual functionality, responsive layouts, Git version control, and deployment through GitHub Pages.",
+    projectAtmosDevelopment:
+      "Developed as Project 3 of the Web Development 1 – Front End course at Laurea, inspired by my experience developing VoltReal. I applied JavaScript fundamentals, external libraries, REST API integration, responsive design and interactive 3D visualization. The academic v1.0.0 release has been deployed through GitHub Pages, with ongoing testing and iterative improvements.",
+
+    projectAtmosImage1: "AtmosReal — Lunar landing page",
+    projectAtmosImage2: "AtmosReal — Interactive globe and weather forecast",
+    projectAtmosImage3:
+      "AtmosReal — Weather Intelligence and data visualization",
+
+    projectAtmosLiveBtn: "Live application — AtmosReal",
+    projectVideoBtn: "Watch demonstration",
+
+    projectKotiStatus: "Collaborative academic project · Software design",
+
+    projectKotiDescription:
+      "A household energy decision-support concept designed to help users understand electricity consumption, tariffs, solar production and heating systems, supporting more economical energy-use decisions.",
+
+    projectKotiDevelopment:
+      "I initiated the original concept and helped guide its development within our team during the Software Design Process course at Laurea. Together, we developed the product vision, user stories, product backlog, acceptance criteria, system context diagram, API specifications and data flow diagrams. A separate downstream student team developed an interactive proof of concept during a short implementation exercise. The prototype requires further validation and refinement.",
+
+    projectKotiImage1: "KotiWatt — Product vision",
+    projectKotiImage2: "KotiWatt — User story map",
+    projectKotiImage3: "KotiWatt — System context diagram and APIs",
+    projectKotiImage4: "KotiWatt — Household profile data flow diagram",
+    projectKotiImage5: "KotiWatt — Downstream proof of concept",
+
+    projectKotiDemoBtn: "View downstream prototype",
+
+    projectStatusAcademicCompleted:
+      "Individual academic project · Completed coursework",
+
+    projectMetalDescription:
+      "An interactive heavy metal music discovery application that enables users to search for artists, explore discographies, view album artwork and discover tracks using TheAudioDB and Apple iTunes Search APIs.",
+
+    projectMetalDevelopment:
+      "Developed as Project 2a of the Web Development 1 – Front End course at Laurea, this application evolved from one of my earlier HTML and CSS projects. I preserved its original artistic identity while introducing native JavaScript, asynchronous data retrieval using fetch(), REST API integration, DOM manipulation, event handling and error management. The application was further refined based on teacher feedback and practical testing.",
+
+    projectMetalImage1: "Metal Library — Artist search",
+    projectMetalImage2: "Metal Library — Artist discography",
+    projectMetalImage3: "Metal Library — Album details and tracks",
+    projectMetalImage4: "Metal Library — Explore Metal Universe",
+
+    projectMetalLiveBtn: "Live application — Metal Library",
+
+    projectPortfolioStatus: "Individual project · Ongoing development",
+
+    projectPortfolioDescription:
+      "A responsive, multilingual personal portfolio presenting my academic background, professional experience, technical competencies and software projects in English, Finnish and Spanish.",
+
+    projectPortfolioDevelopment:
+      "The first version was developed in January 2026 during my introductory web development studies using HTML, CSS and Bootstrap. As my programming knowledge evolved, I progressively restructured the website, separating JavaScript functionality and translations, organizing assets, optimizing images and implementing interactive project gateways, reusable modals and responsive CSS Grid layouts.",
+
+    projectPortfolioCaption1:
+      "Original portfolio — Homepage and introduction (January 2026)",
+    projectPortfolioCaption2: "Original portfolio — Technical skills and tools",
+    projectPortfolioCaption3: "Original portfolio — Full-page overview",
+
+    projectJacomeStatus: "Individual project · Published website",
+
+    projectJacomeDescription:
+      "A bilingual website developed for Mexican musician and guitarist Guillermo Jácome, presenting his musical career, artistic identity, photographs, events and contact information.",
+
+    projectJacomeDevelopment:
+      "Developed during my introductory web development studies as one of my first practical website projects. I worked with HTML, CSS, responsive design and multilingual functionality. At that stage, I had no previous JavaScript knowledge and implemented the interactive features with AI assistance. This project became an important starting point for my subsequent programming studies.",
+
+    projectJacomeCaption1: "Musician website — Homepage and artist biography",
+    projectJacomeCaption2: "Musician website — Full multimedia gallery",
+    projectJacomeCaption3: "Musician website — Live performance photography",
+    projectJacomeCaption4:
+      "Musician website — Contact, social media and merchandise",
+
+    projectJacomeWebsiteBtn: "Visit official website",
+
+    projectWhizzStatus: "Collaborative academic project · Database design",
+
+    projectWhizzDescription:
+      "A relational database concept for connecting music fans, artists and live music events through a digital platform. The database model covers artists, venues, gigs, songs, setlists, merchandise and orders.",
+
+    projectWhizzDevelopment:
+      "Developed during the Database Design and Implementation course at Laurea. I took a leading role in the database design, relational modeling, project documentation and final presentation. The project focused on database architecture, table relationships and SQL queries rather than implementing a complete end-user application.",
+
+    projectWhizzImage1: "WhizzYou — SQL database design presentation",
+    projectWhizzImage2:
+      "WhizzYou — Application concept, goals and target users",
+    projectWhizzImage3: "WhizzYou — Need for a fan-centered platform",
+    projectWhizzImage4: "WhizzYou — Entity-relationship diagram (ERD)",
+
+    projectTurnStatus: "Individual academic project · Completed coursework",
+
+    projectTurnDescription:
+      "A responsive application designed to record work shifts, production figures and product-specific rates, helping users calculate and monitor estimated weekly and monthly performance bonuses.",
+
+    projectTurnDevelopment:
+      "Developed as my first project in the Web Development 1 — Front End course at Laurea, drawing inspiration from my professional experience in logistics. The project involved JavaScript calculations, event handling, DOM manipulation, form validation, responsive design and persistent browser storage using localStorage. The portfolio screenshots containing operational records use illustrative demonstration data.",
+
+    projectTurnImage1: "TurnBonusRaptor — Application overview and shift entry",
+    projectTurnImage2: "TurnBonusRaptor — Product Rate Book and bonus rates",
+    projectTurnImage3: "TurnBonusRaptor — Work entries (demonstration data)",
+    projectTurnImage4:
+      "TurnBonusRaptor — Monthly bonus summary (demonstration data)",
+
+    projectTurnLiveBtn: "Live application — TurnBonusRaptor",
 
     projectGithubBtn: "View on GitHub",
-    projectAcademicStatus: "Collaborative academic project",
 
     testimonialsTitle: "Testimonials",
     testimonialsBadge: "Feedback",
@@ -203,14 +297,15 @@ const translations = {
     contactNameLabel: "Name",
     contactEmailLabel: "Email",
     contactMsgLabel: "Message",
-    contactSendBtn: "Send message",
+    contactSendBtn: "Open email draft",
     contactNote:
       "Note: If you would like more detailed information about my profile, I can provide my CV and a full printable portfolio upon request.",
     contactNamePh: "Your name",
     contactEmailPh: "your.email@example.com",
     contactMsgPh: "Write your message here…",
-    thankYouTitle: "Thank you!",
-    thankYouText: "Your message is ready. Your email client will open shortly.",
+    thankYouTitle: "Message prepared",
+    thankYouText:
+      "Review and send the message in your email application. If it does not open, use one of the email links.",
     contactEmailSchool: "Student email (Laurea UAS)",
     contactEmailPersonal: "Personal email",
     footerTagline:
@@ -367,24 +462,129 @@ const translations = {
       "Projekti kehittyi Excel-mallista ja Pythonilla sekä Streamlitilla toteutetusta prototyypistä Lovablen avulla kehitetyksi tekoälyavusteiseksi verkkosovellukseksi. Olen jatkanut sovelluksen kehittämistä ja testaamista hyödyntäen modernia JavaScript-pohjaista kehitystyönkulkua sekä Viteä, npm:ää, Gitiä ja Cloudflarea. Nykyinen toteutus käyttää Reactia ja TypeScriptiä, joihin olen tutustunut tekoälyavusteisen kehityksen kautta, mutta joita en ole vielä opiskellut varsinaisissa opinnoissani.",
 
     projectVoltImage1: "VoltReal — Sovelluksen hallintanäkymä",
-    projectVoltImage2: "VoltReal — Sovelluksen toinen näkymä",
+    projectVoltImage2:
+      "VoltReal — Latauskustannusten vertailu ja energiavirrat",
 
     projectVoltLiveBtn: "Live-sovellus — VoltReal",
 
-    projectEvTitle: "EV Charging Optimizer",
-    projectEvText:
-      "Kehitin käytännön työkalun sähköauton latauspäätösten tueksi hyödyntäen sähkön spot-hintoja, siirtokustannuksia, aurinkosähkön tuotantoa ja lataustarvetta. Projekti kehittyi Excel-mallista Pythonilla ja Streamlitilla toteutetuksi sovellukseksi.",
+    projectStatusAcademicTesting:
+      "Itsenäinen opiskeluprojekti · Testaus käytännössä",
 
-    projectDbTitle: "Music Gigs -tietokanta",
-    projectDbText:
-      "Kehitin yhdessä opiskelukaverini kanssa relaatiotietokannan musiikkitapahtuma- ja fanisovellusta varten osana kurssiprojektia. Projekti sisälsi toisiinsa liittyviä tauluja artisteille, tapahtumapaikoille, keikoille, kappaleille, settilistoille, tuotteille ja tilauksille sekä SQL-kyselyitä tiedon hakemiseen ja analysointiin.",
+    projectAtmosDescription:
+      "Interaktiivinen 3D-sääsovellus, joka yhdistää maantieteellisen tutkimisen ajantasaiseen säätietoon. Käyttäjät voivat tutkia digitaalista maapalloa, etsiä kaupunkeja ja tarkastella nykyisiä sääolosuhteita, viiden päivän sääennusteita ja meteorologista dataa.",
 
-    projectWebTitle: "Web-kehitysprojektit",
-    projectWebText:
-      "Suunnittelin ja kehitin responsiivisia verkkosivustoja HTML:n, CSS:n, Bootstrapin ja JavaScriptin avulla. Projekteihin sisältyy monikielisiä toimintoja, responsiivisia käyttöliittymiä, Git-versionhallintaa ja julkaisemista GitHub Pagesissa.",
+    projectAtmosDevelopment:
+      "Sovellus on kehitetty Laurean Web Development 1 – Front End -opintojakson kolmantena projektina VoltRealin kehittämisestä saamieni kokemusten pohjalta. Olen soveltanut JavaScriptin perusteita, ulkoisia kirjastoja, REST-rajapintojen integrointia, responsiivista suunnittelua ja interaktiivista 3D-visualisointia. Opintojakson v1.0.0-versio on julkaistu GitHub Pagesissa, ja testaus sekä jatkokehitys jatkuvat.",
+
+    projectAtmosImage1: "AtmosReal — Kuuaiheinen aloitussivu",
+    projectAtmosImage2: "AtmosReal — Interaktiivinen maapallo ja sääennuste",
+    projectAtmosImage3: "AtmosReal — Säätietojen analysointi ja visualisointi",
+
+    projectAtmosLiveBtn: "Live-sovellus — AtmosReal",
+    projectVideoBtn: "Katso esittelyvideo",
+
+    projectKotiStatus:
+      "Yhteistyönä toteutettu opiskeluprojekti · Ohjelmistosuunnittelu",
+
+    projectKotiDescription:
+      "Kotitalouden energiankäytön päätöksentekoa tukeva konsepti, jonka tavoitteena on auttaa käyttäjiä ymmärtämään sähkönkulutusta, tariffeja, aurinkosähkön tuotantoa ja lämmitysjärjestelmiä sekä tekemään taloudellisempia energiankäyttöpäätöksiä.",
+
+    projectKotiDevelopment:
+      "Esitin alkuperäisen idean ja osallistuin aktiivisesti sen kehittämisen ohjaamiseen Laurean Software Design Process -opintojaksolla. Kehitimme tiimin kanssa tuotevision, käyttäjätarinat, tuotteen kehitysjonon, hyväksymiskriteerit, järjestelmän kontekstikaavion, API-rajapintojen määrittelyt ja tietovuokaaviot. Erillinen opiskelijatiimi toteutti lyhyen ohjelmistokehitysharjoituksen aikana interaktiivisen konseptiprototyypin, joka vaatii edelleen arviointia ja jatkokehitystä.",
+
+    projectKotiImage1: "KotiWatt — Tuotevisio",
+    projectKotiImage2: "KotiWatt — Käyttäjätarinakartta",
+    projectKotiImage3:
+      "KotiWatt — Järjestelmän kontekstikaavio ja API-rajapinnat",
+    projectKotiImage4: "KotiWatt — Kotitalousprofiilin tietovuokaavio",
+    projectKotiImage5:
+      "KotiWatt — Toisen opiskelijatiimin toteuttama prototyyppi",
+
+    projectKotiDemoBtn: "Tutustu toisen opiskelijatiimin prototyyppiin",
+
+    projectStatusAcademicCompleted:
+      "Itsenäinen opiskeluprojekti · Opintojakson tehtävä suoritettu",
+
+    projectMetalDescription:
+      "Interaktiivinen metallimusiikin löytämiseen tarkoitettu verkkosovellus, jossa käyttäjät voivat etsiä artisteja, tutkia diskografioita sekä tarkastella levynkansia ja kappaleita TheAudioDB- ja Apple iTunes Search -rajapintojen avulla.",
+
+    projectMetalDevelopment:
+      "Sovellus on kehitetty Laurean Web Development 1 – Front End -opintojakson projektina 2a aikaisemman HTML- ja CSS-projektini pohjalta. Säilytin alkuperäisen visuaalisen identiteetin ja laajensin sovellusta JavaScriptillä, asynkronisella tiedonhaulla fetch()-funktion avulla, REST-rajapintojen integroinnilla, DOM-manipulaatiolla, tapahtumankäsittelyllä ja virheenkäsittelyllä. Sovellusta on kehitetty edelleen opettajan palautteen ja käytännön testauksen perusteella.",
+
+    projectMetalImage1: "Metal Library — Artistihaku",
+    projectMetalImage2: "Metal Library — Artistin diskografia",
+    projectMetalImage3: "Metal Library — Albumin tiedot ja kappaleet",
+    projectMetalImage4: "Metal Library — Metallimusiikin tutkiminen",
+
+    projectMetalLiveBtn: "Live-sovellus — Metal Library",
+
+    projectPortfolioStatus: "Itsenäinen projekti · Jatkuva kehitys",
+
+    projectPortfolioDescription:
+      "Responsiivinen ja monikielinen henkilökohtainen portfolio, joka esittelee koulutustaustani, työkokemukseni, teknisen osaamiseni ja ohjelmistoprojektini englanniksi, suomeksi ja espanjaksi.",
+
+    projectPortfolioDevelopment:
+      "Ensimmäinen versio syntyi tammikuussa 2026 verkkosivustojen kehittämisen perusopintojen aikana HTML:n, CSS:n ja Bootstrapin avulla. Ohjelmointiosaamiseni kehittyessä olen uudistanut sivuston rakennetta, eriyttänyt JavaScript-toiminnot ja käännökset, järjestänyt resurssitiedostot, optimoinut kuvat sekä toteuttanut interaktiivisia projektikortteja, uudelleenkäytettäviä modaalisia ikkunoita ja responsiivisia CSS Grid -asetteluja.",
+
+    projectPortfolioCaption1:
+      "Alkuperäinen portfolio — Etusivu ja esittely (tammikuu 2026)",
+    projectPortfolioCaption2:
+      "Alkuperäinen portfolio — Tekninen osaaminen ja työkalut",
+    projectPortfolioCaption3: "Alkuperäinen portfolio — Koko sivun näkymä",
+
+    projectJacomeStatus: "Itsenäinen projekti · Julkaistu verkkosivusto",
+
+    projectJacomeDescription:
+      "Meksikolaiselle muusikolle ja kitaristille Guillermo Jácomelle kehitetty kaksikielinen verkkosivusto, joka esittelee hänen musiikkiuraansa, taiteellista identiteettiään, valokuviaan, tapahtumiaan ja yhteystietojaan.",
+
+    projectJacomeDevelopment:
+      "Toteutin sivuston verkkosivustojen kehittämisen perusopintojen aikana yhtenä ensimmäisistä käytännön verkkoprojekteistani. Työskentelin HTML:n, CSS:n, responsiivisen suunnittelun ja monikielisten toimintojen parissa. Tuolloin minulla ei ollut aiempaa JavaScript-osaamista, joten toteutin interaktiiviset toiminnot tekoälyn avustuksella. Projekti muodosti tärkeän lähtökohdan myöhemmille ohjelmointiopinnoilleni.",
+
+    projectJacomeCaption1:
+      "Muusikon verkkosivusto — Etusivu ja artistin esittely",
+    projectJacomeCaption2: "Muusikon verkkosivusto — Koko multimediagalleria",
+    projectJacomeCaption3:
+      "Muusikon verkkosivusto — Valokuvia live-esiintymisistä",
+    projectJacomeCaption4:
+      "Muusikon verkkosivusto — Yhteystiedot, sosiaalinen media ja fanituotteet",
+
+    projectJacomeWebsiteBtn: "Siirry viralliselle verkkosivustolle",
+
+    projectWhizzStatus:
+      "Yhteistyönä toteutettu opiskeluprojekti · Tietokantasuunnittelu",
+
+    projectWhizzDescription:
+      "Relaatiotietokantakonsepti digitaalista alustaa varten, joka yhdistää musiikin ystäviä, artisteja ja musiikkitapahtumia. Tietokantamalli kattaa artistit, tapahtumapaikat, keikat, kappaleet, settilistat, oheistuotteet ja tilaukset.",
+
+    projectWhizzDevelopment:
+      "Projekti toteutettiin Laurean tietokantojen suunnittelun ja toteutuksen opintojaksolla. Minulla oli keskeinen rooli tietokannan suunnittelussa, relaatiomallinnuksessa, projektin dokumentoinnissa ja loppuesityksessä. Projektissa keskityttiin tietokanta-arkkitehtuuriin, taulujen välisiin suhteisiin ja SQL-kyselyihin kokonaisen loppukäyttäjäsovelluksen toteuttamisen sijaan.",
+
+    projectWhizzImage1: "WhizzYou — SQL-tietokantasuunnittelun esittely",
+    projectWhizzImage2:
+      "WhizzYou — Sovelluskonsepti, tavoitteet ja kohderyhmät",
+    projectWhizzImage3: "WhizzYou — Fanilähtöisen alustan tarve",
+    projectWhizzImage4: "WhizzYou — Tietokannan ER-kaavio",
+
+    projectTurnStatus:
+      "Itsenäinen opiskeluprojekti · Suoritettu kurssiprojekti",
+
+    projectTurnDescription:
+      "Responsiivinen sovellus työvuorojen, tuotantomäärien ja tuotekohtaisten korvausten kirjaamiseen sekä arvioitujen viikko- ja kuukausikohtaisten suoritusbonusten laskemiseen ja seurantaan.",
+
+    projectTurnDevelopment:
+      "Kehitin sovelluksen ensimmäisenä projektinani Laurean Web Development 1 — Front End -opintojaksolla hyödyntäen logistiikka-alan työkokemustani. Projekti sisälsi JavaScript-laskentaa, tapahtumankäsittelyä, DOM-manipulaatiota, lomakkeiden validointia, responsiivista suunnittelua ja tietojen tallentamista selaimen localStorage-muistiin. Portfolion kuvissa esitetyt työskentelytiedot ovat havainnollistavia esimerkkitietoja.",
+
+    projectTurnImage1:
+      "TurnBonusRaptor — Sovelluksen yleiskatsaus ja työvuoron kirjaaminen",
+    projectTurnImage2:
+      "TurnBonusRaptor — Tuoteluettelo ja tuotekohtaiset bonukset",
+    projectTurnImage3: "TurnBonusRaptor — Työvuorokirjaukset (esimerkkitiedot)",
+    projectTurnImage4:
+      "TurnBonusRaptor — Kuukauden bonusyhteenveto (esimerkkitiedot)",
+
+    projectTurnLiveBtn: "Avaa sovellus — TurnBonusRaptor",
 
     projectGithubBtn: "Näytä GitHubissa",
-    projectAcademicStatus: "Yhteistyönä toteutettu opiskeluprojekti",
 
     testimonialsTitle: "Suositukset",
     testimonialsBadge: "Palaute",
@@ -433,14 +633,15 @@ const translations = {
     contactNameLabel: "Nimi",
     contactEmailLabel: "Sähköposti",
     contactMsgLabel: "Viesti",
-    contactSendBtn: "Lähetä viesti",
+    contactSendBtn: "Avaa sähköpostiluonnos",
     contactNote:
       "Huom: Jos haluat tarkempaa tietoa profiilistani, voin toimittaa CV:ni ja täydellisen tulostettavan portfolion pyynnöstä.",
     contactNamePh: "Nimesi",
     contactEmailPh: "sinun.sahkoposti@example.com",
     contactMsgPh: "Kirjoita viestisi tähän…",
-    thankYouTitle: "Kiitos!",
-    thankYouText: "Viestisi on valmis. Sähköpostiohjelmasi avautuu pian.",
+    thankYouTitle: "Viesti on valmis",
+    thankYouText:
+      "Tarkista ja lähetä viesti sähköpostisovelluksessasi. Jos sovellus ei avaudu, käytä jotakin sähköpostilinkeistä.",
     contactEmailSchool: "Opiskelijasähköposti (Laurea UAS)",
     contactEmailPersonal: "Henkilökohtainen sähköposti",
     footerTagline:
@@ -600,24 +801,132 @@ const translations = {
       "El proyecto evolucionó de un modelo en Excel y un prototipo en Python y Streamlit a una aplicación web desarrollada con asistencia de inteligencia artificial mediante Lovable. He continuado su desarrollo y las pruebas utilizando un entorno moderno basado en JavaScript, con Vite, npm, Git y Cloudflare. La implementación actual utiliza React y TypeScript, tecnologías que he explorado mediante el desarrollo asistido por IA, pero que aún no he estudiado formalmente.",
 
     projectVoltImage1: "VoltReal — Panel de la aplicación",
-    projectVoltImage2: "VoltReal — Vista adicional de la aplicación",
+    projectVoltImage2:
+      "VoltReal — Comparación de costes de recarga y flujo de energía",
 
     projectVoltLiveBtn: "Aplicación en línea — VoltReal",
 
-    projectEvTitle: "EV Charging Optimizer",
-    projectEvText:
-      "Desarrollé una herramienta práctica para apoyar decisiones sobre la carga de vehículos eléctricos utilizando precios spot de electricidad, costes de distribución, producción solar y demanda de carga. El proyecto evolucionó de un modelo en Excel a una aplicación desarrollada con Python y Streamlit.",
+    projectStatusAcademicTesting:
+      "Proyecto académico individual · Pruebas en condiciones reales",
 
-    projectDbTitle: "Base de Datos Music Gigs",
-    projectDbText:
-      "Desarrollé junto con un compañero de clase una base de datos relacional para una aplicación de conciertos y aficionados a la música como parte de un proyecto de curso. El proyecto incluyó tablas relacionadas para artistas, lugares, conciertos, canciones, setlists, productos y pedidos, además de consultas SQL para recuperar y analizar datos.",
+    projectAtmosDescription:
+      "Aplicación meteorológica interactiva en 3D que combina la exploración geográfica con información meteorológica actualizada. Los usuarios pueden explorar un globo terráqueo digital, buscar ciudades y visualizar condiciones meteorológicas actuales, pronósticos de cinco días y datos meteorológicos.",
 
-    projectWebTitle: "Proyectos de Desarrollo Web",
-    projectWebText:
-      "Diseñé y desarrollé sitios web responsivos utilizando HTML, CSS, Bootstrap y JavaScript, incluyendo funcionalidad multilingüe, diseños adaptables, control de versiones con Git y publicación mediante GitHub Pages.",
+    projectAtmosDevelopment:
+      "Desarrollado como el tercer proyecto del curso Web Development 1 – Front End de Laurea, inspirado en la experiencia adquirida durante el desarrollo de VoltReal. He aplicado fundamentos de JavaScript, bibliotecas externas, integración de API REST, diseño responsivo y visualización interactiva en 3D. La versión académica v1.0.0 ha sido publicada mediante GitHub Pages, y las pruebas y mejoras continúan.",
+
+    projectAtmosImage1: "AtmosReal — Página de inicio con escenario lunar",
+    projectAtmosImage2:
+      "AtmosReal — Globo interactivo y pronóstico meteorológico",
+    projectAtmosImage3:
+      "AtmosReal — Análisis y visualización de datos meteorológicos",
+
+    projectAtmosLiveBtn: "Aplicación en línea — AtmosReal",
+    projectVideoBtn: "Ver video demostrativo",
+
+    projectKotiStatus: "Proyecto académico colaborativo · Diseño de software",
+
+    projectKotiDescription:
+      "Concepto de una aplicación de apoyo a la toma de decisiones energéticas del hogar, diseñada para ayudar a los usuarios a comprender el consumo eléctrico, las tarifas, la producción de energía solar y los sistemas de calefacción, favoreciendo decisiones de consumo más económicas.",
+
+    projectKotiDevelopment:
+      "He propuesto el concepto original y participado activamente en la orientación de su desarrollo dentro de nuestro equipo durante el curso Software Design Process de Laurea. En colaboración, hemos desarrollado la visión del producto, historias de usuario, product backlog, criterios de aceptación, diagrama de contexto del sistema, especificaciones de API y diagramas de flujo de datos. Otro equipo de estudiantes desarrolló una prueba de concepto interactiva durante un breve ejercicio de implementación. El prototipo requiere mayor validación y mejoras.",
+
+    projectKotiImage1: "KotiWatt — Visión del producto",
+    projectKotiImage2: "KotiWatt — Mapa de historias de usuario",
+    projectKotiImage3: "KotiWatt — Diagrama de contexto del sistema y API",
+    projectKotiImage4:
+      "KotiWatt — Diagrama de flujo de datos del perfil del hogar",
+    projectKotiImage5:
+      "KotiWatt — Prueba de concepto del equipo de implementación",
+
+    projectKotiDemoBtn: "Ver prototipo del equipo de implementación",
+
+    projectStatusAcademicCompleted:
+      "Proyecto académico individual · Proyecto de curso finalizado",
+
+    projectMetalDescription:
+      "Aplicación interactiva para el descubrimiento de música heavy metal que permite buscar artistas, explorar discografías, consultar portadas de álbumes y descubrir canciones mediante las API de TheAudioDB y Apple iTunes Search.",
+
+    projectMetalDevelopment:
+      "Desarrollada como el proyecto 2a del curso Web Development 1 – Front End de Laurea, esta aplicación surgió de uno de mis primeros proyectos de HTML y CSS. He conservado su identidad artística original e incorporado JavaScript nativo, obtención asíncrona de datos mediante fetch(), integración de API REST, manipulación del DOM, gestión de eventos y manejo de errores. Asimismo, he realizado mejoras a partir de las observaciones del profesor y las pruebas prácticas.",
+
+    projectMetalImage1: "Metal Library — Búsqueda de artistas",
+    projectMetalImage2: "Metal Library — Discografía del artista",
+    projectMetalImage3: "Metal Library — Detalles del álbum y canciones",
+    projectMetalImage4: "Metal Library — Exploración del universo metalero",
+
+    projectMetalLiveBtn: "Aplicación en línea — Metal Library",
+
+    projectPortfolioStatus: "Proyecto individual · Desarrollo continuo",
+
+    projectPortfolioDescription:
+      "Portafolio personal multilingüe y de diseño adaptable que presenta mi formación académica, experiencia profesional, competencias técnicas y proyectos de software en inglés, finés y español.",
+
+    projectPortfolioDevelopment:
+      "La primera versión fue desarrollada en enero de 2026 durante mis estudios iniciales de desarrollo web, utilizando HTML, CSS y Bootstrap. A medida que he ampliado mis conocimientos de programación, he reestructurado el sitio web, separado la funcionalidad de JavaScript y las traducciones, organizado los recursos, optimizado las imágenes e implementado tarjetas interactivas de proyectos, ventanas modales reutilizables y diseños adaptables mediante CSS Grid.",
+
+    projectPortfolioCaption1:
+      "Portafolio original — Página de inicio y presentación (enero de 2026)",
+    projectPortfolioCaption2:
+      "Portafolio original — Capacidades técnicas y herramientas",
+    projectPortfolioCaption3: "Portafolio original — Vista de página completa",
+
+    projectJacomeStatus: "Proyecto individual · Sitio web publicado",
+
+    projectJacomeDescription:
+      "Sitio web bilingüe desarrollado para el músico y guitarrista mexicano Guillermo Jácome, que presenta su trayectoria musical, identidad artística, fotografías, eventos e información de contacto.",
+
+    projectJacomeDevelopment:
+      "Este ha sido uno de mis primeros proyectos prácticos durante mis estudios iniciales de desarrollo web. He trabajado con HTML, CSS, diseño adaptable y funcionalidad multilingüe. He implementado las funciones interactivas con asistencia de inteligencia artificial, ya que en aquel momento aún no tenía conocimientos de JavaScript. Este proyecto ha constituido un importante punto de partida para mis posteriores estudios de programación.",
+
+    projectJacomeCaption1:
+      "Sitio web del músico — Página de inicio y biografía del artista",
+    projectJacomeCaption2: "Sitio web del músico — Galería multimedia completa",
+    projectJacomeCaption3:
+      "Sitio web del músico — Fotografías de actuaciones en directo",
+    projectJacomeCaption4:
+      "Sitio web del músico — Contacto, redes sociales y merchandising",
+
+    projectJacomeWebsiteBtn: "Visitar sitio web oficial",
+
+    projectWhizzStatus:
+      "Proyecto académico colaborativo · Diseño de bases de datos",
+
+    projectWhizzDescription:
+      "Concepto de base de datos relacional para una plataforma digital que conecta a aficionados a la música, artistas y eventos musicales. El modelo contempla artistas, recintos, conciertos, canciones, repertorios, productos y pedidos.",
+
+    projectWhizzDevelopment:
+      "Proyecto desarrollado durante el curso de Diseño e Implementación de Bases de Datos en Laurea. Asumí un papel principal en el diseño de la base de datos, el modelado relacional, la documentación del proyecto y la presentación final. El trabajo se centró en la arquitectura de la base de datos, las relaciones entre tablas y las consultas SQL, sin llegar a implementar una aplicación completa para el usuario final.",
+
+    projectWhizzImage1:
+      "WhizzYou — Presentación del diseño de la base de datos SQL",
+    projectWhizzImage2:
+      "WhizzYou — Concepto de la aplicación, objetivos y usuarios",
+    projectWhizzImage3:
+      "WhizzYou — Necesidad de una plataforma centrada en los aficionados",
+    projectWhizzImage4: "WhizzYou — Diagrama entidad-relación (DER)",
+
+    projectTurnStatus:
+      "Proyecto académico individual · Proyecto de curso completado",
+
+    projectTurnDescription:
+      "Aplicación de diseño adaptable destinada al registro de turnos de trabajo, cifras de producción y tarifas por producto, facilitando el cálculo y seguimiento de bonificaciones semanales y mensuales estimadas por rendimiento.",
+
+    projectTurnDevelopment:
+      "He desarrollado esta aplicación como mi primer proyecto del curso Web Development 1 — Front End en Laurea, inspirándome en mi experiencia profesional en logística. El proyecto incluyó cálculos con JavaScript, gestión de eventos, manipulación del DOM, validación de formularios, diseño adaptable y almacenamiento persistente en el navegador mediante localStorage. Las capturas del portafolio que contienen registros operativos utilizan datos ficticios con fines demostrativos.",
+
+    projectTurnImage1: "TurnBonusRaptor — Vista general y registro de turnos",
+    projectTurnImage2:
+      "TurnBonusRaptor — Catálogo de productos y bonificaciones por unidad",
+    projectTurnImage3:
+      "TurnBonusRaptor — Registro de turnos (datos de ejemplo)",
+    projectTurnImage4:
+      "TurnBonusRaptor — Resumen mensual de bonificaciones (datos de ejemplo)",
+
+    projectTurnLiveBtn: "Aplicación en línea — TurnBonusRaptor",
 
     projectGithubBtn: "Ver en GitHub",
-    projectAcademicStatus: "Proyecto académico colaborativo",
 
     testimonialsTitle: "Testimonios",
     testimonialsBadge: "Comentarios",
@@ -666,15 +975,15 @@ const translations = {
     contactNameLabel: "Nombre",
     contactEmailLabel: "Correo",
     contactMsgLabel: "Mensaje",
-    contactSendBtn: "Enviar",
+    contactSendBtn: "Abrir borrador de correo",
     contactNote:
       "Nota: Si desea obtener información más detallada sobre mi perfil, puedo enviarle mi CV y mi portafolio completo en versión para imprimir.",
     contactNamePh: "Tu nombre",
     contactEmailPh: "tu.correo@example.com",
     contactMsgPh: "Escribe tu mensaje aquí…",
-    thankYouTitle: "¡Gracias!",
+    thankYouTitle: "Mensaje preparado",
     thankYouText:
-      "Tu mensaje está listo. Tu cliente de correo se abrirá en breve.",
+      "Revisa y envía el mensaje desde tu aplicación de correo. Si no se abre, utiliza uno de los enlaces de correo electrónico.",
     contactEmailSchool: "Correo académico (Laurea UAS)",
     contactEmailPersonal: "Correo personal",
     footerTagline:

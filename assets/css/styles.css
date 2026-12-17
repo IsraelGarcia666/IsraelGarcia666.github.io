@@ -136,10 +136,36 @@ body {
    ========================= */
 
 .section-card {
+  position: relative;
   background-color: var(--card-bg);
   border-radius: 14px;
   padding: 1.5rem;
-  border: 1px solid var(--border-color);
+
+  border: 1px solid color-mix(in srgb, var(--personal-accent) 25%, transparent);
+}
+
+.section-card,
+.footer {
+  --personal-accent: #32c832;
+}
+
+.section-card::before,
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--personal-accent),
+    transparent
+  );
+
+  pointer-events: none;
 }
 
 /* =========================
@@ -859,6 +885,9 @@ body {
 
 #projectModal .modal-body {
   line-height: 1.65;
+  color-scheme: dark;
+  scrollbar-width: thin;
+  scrollbar-color: var(--project-color) transparent;
 }
 
 .project-modal-status {
@@ -896,7 +925,7 @@ body {
   display: block;
 
   width: 100%;
-  max-height: 440px;
+  max-height: min(32vh, 320px);
 
   object-fit: contain;
 }
@@ -1231,7 +1260,7 @@ body {
 /* Section titles */
 .section-card h2,
 .section-card h3 {
-  color: #d8d5d5;
+  color: #24d387d7;
 }
 
 /* =========================
@@ -1239,7 +1268,7 @@ body {
    ========================= */
 
 .hero-title {
-  color: var(--primary-color);
+  color: #f39f18d7;
 }
 
 /* =========================
@@ -1279,8 +1308,12 @@ img {
 
 /* Footer */
 .footer {
+  position: relative;
   background-color: rgba(22, 26, 32, 0.9);
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+  border-top: 1px solid
+    color-mix(in srgb, var(--personal-accent) 25%, transparent);
+
   color: #eaf1e8;
 }
 
@@ -1335,7 +1368,9 @@ img {
 
 .academic-stat {
   padding: 1.2rem 0.75rem;
-  border: 1px solid var(--border-color);
+
+  border: 1px solid color-mix(in srgb, var(--personal-accent) 25%, transparent);
+
   border-radius: 12px;
   background-color: rgba(15, 17, 21, 0.4);
   height: 100%;

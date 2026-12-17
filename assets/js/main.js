@@ -23,35 +23,60 @@ function setLanguage(lang) {
 
 setLanguage("en");
 
-// Contact form → show thank you + open email client
-document
-  .getElementById("contactForm")
-  ?.addEventListener("submit", function (e) {
-    e.preventDefault();
+// =========================
+// CONTACT FORM
+// =========================
 
-    const name = document.getElementById("contactName").value.trim();
-    const email = document.getElementById("contactEmail").value.trim();
-    const message = document.getElementById("contactMsg").value.trim();
+const contactForm = document.getElementById("contactForm");
+const contactFeedback = document.getElementById("thankYouMessage");
 
-    // 1) Show thank-you message
-    const thankYou = document.getElementById("thankYouMessage");
-    thankYou?.classList.remove("d-none");
+// Hide previous confirmation when the visitor edits the form
+contactForm?.addEventListener("input", () => {
+  contactFeedback?.classList.add("d-none");
+});
 
-    // Optional: hide the form after submit
-    // this.classList.add("d-none");
+contactForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
 
-    const subject = encodeURIComponent(
-      `Portfolio contact from ${name || "visitor"}`,
-    );
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
-    );
+  contactFeedback?.classList.add("d-none");
 
-    // 2) Small delay so the message is visible before mail client opens
-    setTimeout(() => {
-      window.location.href = `mailto:Israel.Garcia.Real@student.laurea.fi?subject=${subject}&body=${body}`;
-    }, 150);
-  });
+  const nameField = document.getElementById("contactName");
+  const emailField = document.getElementById("contactEmail");
+  const messageField = document.getElementById("contactMsg");
+
+  // Normalize input and remove control characters from the name
+  nameField.value = nameField.value
+    .replace(/[\u0000-\u001f\u007f]/g, " ")
+    .trim();
+
+  emailField.value = emailField.value.trim();
+  messageField.value = messageField.value.trim();
+
+  // Validate again after trimming whitespace
+  if (!contactForm.reportValidity()) {
+    return;
+  }
+
+  // Safely encode the email subject
+  const subject = encodeURIComponent(
+    `Portfolio contact from ${nameField.value}`,
+  );
+
+  // Normalize email body line breaks
+  const bodyText = (
+    `Name: ${nameField.value}\n` +
+    `Email: ${emailField.value}\n\n` +
+    `Message:\n${messageField.value}`
+  ).replace(/\r\n|\r|\n/g, "\r\n");
+
+  const body = encodeURIComponent(bodyText);
+
+  // Show draft preparation feedback
+  contactFeedback?.classList.remove("d-none");
+
+  // Open the visitor's email application
+  window.location.href = `mailto:Israel.Garcia.Real@student.laurea.fi?subject=${subject}&body=${body}`;
+});
 
 // Read more / Read less toggle
 
@@ -219,6 +244,309 @@ const projectDetails = {
       },
       {
         url: "https://github.com/IsraelGarcia666/chargeflow-dashboard",
+        labelKey: "projectGithubBtn",
+      },
+    ],
+  },
+
+  atmos: {
+    title: "AtmosReal",
+
+    statusKey: "projectStatusAcademicTesting",
+    descriptionKey: "projectAtmosDescription",
+    developmentKey: "projectAtmosDevelopment",
+
+    images: [
+      {
+        file: "AtmosReal_1.webp",
+        captionKey: "projectAtmosImage1",
+      },
+      {
+        file: "AtmosReal_2.webp",
+        captionKey: "projectAtmosImage2",
+      },
+      {
+        file: "AtmosReal_3.webp",
+        captionKey: "projectAtmosImage3",
+      },
+    ],
+
+    technologies: [
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "Globe.gl", file: "globe_logo.png" },
+      { name: "Three.js", file: "ThreeJs_logo.png" },
+      { name: "jQuery", file: "Jquery_logo.png" },
+      { name: "Chart.js", file: "ChartJs_logo.png" },
+      { name: "Open-Meteo API", file: "OpenMeteo_logo.png" },
+      { name: "Tailwind CSS", file: "Tailwind_logo.png" },
+      { name: "Vite", file: "Vite_logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://israelgarciareal.dev/AtmosReal/",
+        labelKey: "projectAtmosLiveBtn",
+      },
+      {
+        url: "https://github.com/IsraelGarcia666/AtmosReal",
+        labelKey: "projectGithubBtn",
+      },
+      {
+        url: "https://youtu.be/ryCJI7wqBtM",
+        labelKey: "projectVideoBtn",
+      },
+    ],
+  },
+
+  koti: {
+    title: "KotiWatt",
+
+    statusKey: "projectKotiStatus",
+    descriptionKey: "projectKotiDescription",
+    developmentKey: "projectKotiDevelopment",
+
+    images: [
+      {
+        file: "KotiWatt_P_vision.webp",
+        captionKey: "projectKotiImage1",
+      },
+      {
+        file: "KotiWatt_UserStoryMap_Redesigned.svg",
+        captionKey: "projectKotiImage2",
+      },
+      {
+        file: "KotiWatt_Context_Diagram.webp",
+        captionKey: "projectKotiImage3",
+      },
+      {
+        file: "Household_ProfileData_Flow_Diagram.webp",
+        captionKey: "projectKotiImage4",
+      },
+      {
+        file: "KotiWatt_dashboard.webp",
+        captionKey: "projectKotiImage5",
+      },
+    ],
+
+    technologies: [{ name: "Lucidchart", file: "Lucidchart_logo.png" }],
+
+    links: [
+      {
+        url: "https://kotiwatt-home-energy-compass.lovable.app/overview",
+        labelKey: "projectKotiDemoBtn",
+      },
+    ],
+  },
+
+  metal: {
+    title: "Metal Library Infierno 666",
+
+    statusKey: "projectStatusAcademicCompleted",
+    descriptionKey: "projectMetalDescription",
+    developmentKey: "projectMetalDevelopment",
+
+    images: [
+      {
+        file: "MetalLibrary_3.webp",
+        captionKey: "projectMetalImage1",
+      },
+      {
+        file: "MetalLibrary_4.webp",
+        captionKey: "projectMetalImage2",
+      },
+      {
+        file: "MetalLibrary_5.webp",
+        captionKey: "projectMetalImage3",
+      },
+      {
+        file: "MetalLibrary_2.webp",
+        captionKey: "projectMetalImage4",
+      },
+    ],
+
+    technologies: [
+      { name: "HTML5", file: "html-logo2.png" },
+      { name: "CSS3", file: "css_logo.png" },
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "Git", file: "Git_logo.png" },
+      { name: "GitHub", file: "github-logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://www.israelgarciareal.dev/Metal-Library-Infierno-666/",
+        labelKey: "projectMetalLiveBtn",
+      },
+      {
+        url: "https://github.com/IsraelGarcia666/Metal-Library-Infierno-666",
+        labelKey: "projectGithubBtn",
+      },
+      {
+        url: "https://www.youtube.com/watch?v=ImrZZ7ui_9I",
+        labelKey: "projectVideoBtn",
+      },
+    ],
+  },
+
+  portfolio: {
+    titleKey: "projectPortfolioTitle",
+    statusKey: "projectPortfolioStatus",
+    descriptionKey: "projectPortfolioDescription",
+    developmentKey: "projectPortfolioDevelopment",
+
+    images: [
+      {
+        file: "Portfolio_v1_B.webp",
+        captionKey: "projectPortfolioCaption1",
+      },
+      {
+        file: "Portfolio_v1_A.webp",
+        captionKey: "projectPortfolioCaption2",
+      },
+      {
+        file: "Portfolio_v1_C.webp",
+        captionKey: "projectPortfolioCaption3",
+      },
+    ],
+
+    technologies: [
+      { name: "HTML5", file: "html-logo2.png" },
+      { name: "CSS3", file: "css_logo.png" },
+      { name: "Bootstrap", file: "bootstrap-logo.png" },
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "Git", file: "Git_logo.png" },
+      { name: "GitHub", file: "github-logo.png" },
+      { name: "VS Code", file: "VScode_logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://github.com/IsraelGarcia666/IsraelGarcia666.github.io",
+        labelKey: "projectGithubBtn",
+      },
+    ],
+  },
+
+  jacome: {
+    title: "Guillermo Jácome",
+    statusKey: "projectJacomeStatus",
+    descriptionKey: "projectJacomeDescription",
+    developmentKey: "projectJacomeDevelopment",
+
+    images: [
+      {
+        file: "JacomeWeb_1.webp",
+        captionKey: "projectJacomeCaption1",
+      },
+      {
+        file: "JacomeWeb_2.webp",
+        captionKey: "projectJacomeCaption2",
+      },
+      {
+        file: "JacomeWeb_2_B.webp",
+        captionKey: "projectJacomeCaption3",
+      },
+      {
+        file: "JacomeWeb_3.webp",
+        captionKey: "projectJacomeCaption4",
+      },
+    ],
+
+    technologies: [
+      { name: "HTML5", file: "html-logo2.png" },
+      { name: "CSS3", file: "css_logo.png" },
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "Git", file: "Git_logo.png" },
+      { name: "GitHub", file: "github-logo.png" },
+      { name: "VS Code", file: "VScode_logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://www.guillermojacome.com/",
+        labelKey: "projectJacomeWebsiteBtn",
+      },
+      {
+        url: "https://github.com/IsraelGarcia666/guillermo-jacome_website",
+        labelKey: "projectGithubBtn",
+      },
+    ],
+  },
+
+  whizz: {
+    title: "WhizzYou",
+    statusKey: "projectWhizzStatus",
+    descriptionKey: "projectWhizzDescription",
+    developmentKey: "projectWhizzDevelopment",
+
+    images: [
+      {
+        file: "WhizzYou_1.webp",
+        captionKey: "projectWhizzImage1",
+      },
+      {
+        file: "WhizzYou_3.webp",
+        captionKey: "projectWhizzImage2",
+      },
+      {
+        file: "WhizzYou_4.webp",
+        captionKey: "projectWhizzImage3",
+      },
+      {
+        file: "WhizzYou_2.webp",
+        captionKey: "projectWhizzImage4",
+      },
+    ],
+
+    technologies: [
+      { name: "MySQL / SQL", file: "MySQL_logo.png" },
+      { name: "HeidiSQL", file: "HeidiS_logo.png" },
+    ],
+
+    links: [],
+  },
+
+  turn: {
+    title: "TurnBonusRaptor",
+    statusKey: "projectTurnStatus",
+    descriptionKey: "projectTurnDescription",
+    developmentKey: "projectTurnDevelopment",
+
+    images: [
+      {
+        file: "TurnBonusRaptor_1.webp",
+        captionKey: "projectTurnImage1",
+      },
+      {
+        file: "TurnBonusRaptor_2.webp",
+        captionKey: "projectTurnImage2",
+      },
+      {
+        file: "TurnBonusRaptor_5.webp",
+        captionKey: "projectTurnImage3",
+      },
+      {
+        file: "TurnBonusRaptor_6.webp",
+        captionKey: "projectTurnImage4",
+      },
+    ],
+
+    technologies: [
+      { name: "HTML5", file: "html-logo2.png" },
+      { name: "CSS3", file: "css_logo.png" },
+      { name: "JavaScript", file: "JS_logo.png" },
+      { name: "Git", file: "Git_logo.png" },
+      { name: "GitHub", file: "github-logo.png" },
+      { name: "VS Code", file: "VScode_logo.png" },
+    ],
+
+    links: [
+      {
+        url: "https://www.israelgarciareal.dev/TurnBonusRaptor/",
+        labelKey: "projectTurnLiveBtn",
+      },
+      {
+        url: "https://github.com/IsraelGarcia666/TurnBonusRaptor",
         labelKey: "projectGithubBtn",
       },
     ],

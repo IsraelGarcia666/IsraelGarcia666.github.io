@@ -125,7 +125,7 @@
 
     <!-- Image -->
     <img
-      src="assets/images/portraits/IsraPic_Nature-1.webp"
+      src="assets/images/portraits/PortfolioIsraPic2.webp"
       alt="Profile photo"
       class="img-fluid rounded profile-img shadow-sm"
     >
@@ -1757,35 +1757,52 @@
 <div class="col-12 col-md-7">
   <form class="row g-3" id="contactForm">
 
-    <div class="col-12 col-md-6">
-      <label class="form-label" data-i18n="contactNameLabel"></label>
-      <input
-        id="contactName"
-        type="text"
-        class="form-control"
-        data-i18n-placeholder="contactNamePh"
-      >
-    </div>
+<div class="col-12 col-md-6">
+  <label for="contactName"
+         class="form-label"
+         data-i18n="contactNameLabel"></label>
 
-    <div class="col-12 col-md-6">
-      <label class="form-label" data-i18n="contactEmailLabel"></label>
-      <input
-        id="contactEmail"
-        type="email"
-        class="form-control"
-        data-i18n-placeholder="contactEmailPh"
-      >
-    </div>
+  <input
+    id="contactName"
+    type="text"
+    class="form-control"
+    autocomplete="name"
+    maxlength="100"
+    required
+    data-i18n-placeholder="contactNamePh"
+  >
+</div>
 
-    <div class="col-12">
-      <label class="form-label" data-i18n="contactMsgLabel"></label>
-      <textarea
-        id="contactMsg"
-        class="form-control"
-        rows="4"
-        data-i18n-placeholder="contactMsgPh"
-      ></textarea>
-    </div>
+<div class="col-12 col-md-6">
+  <label for="contactEmail"
+         class="form-label"
+         data-i18n="contactEmailLabel"></label>
+
+  <input
+    id="contactEmail"
+    type="email"
+    class="form-control"
+    autocomplete="email"
+    maxlength="254"
+    required
+    data-i18n-placeholder="contactEmailPh"
+  >
+</div>
+
+<div class="col-12">
+  <label for="contactMsg"
+         class="form-label"
+         data-i18n="contactMsgLabel"></label>
+
+  <textarea
+    id="contactMsg"
+    class="form-control"
+    rows="4"
+    maxlength="1000"
+    required
+    data-i18n-placeholder="contactMsgPh"
+  ></textarea>
+</div>
 
     <div class="col-12 d-flex justify-content-end">
       <!-- IMPORTANT: type="submit" -->
